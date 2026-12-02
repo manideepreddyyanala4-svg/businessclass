@@ -1,0 +1,7 @@
+# Isolated checks
+
+Run `node consumer-behavior-fomo/10_recruitment_preparation/test_eligibility_gate.js`. The 243 combinations of consent and four Yes/No/blank screens passed. Exactly all five Yes values requested one reservation; a short answer array remained incomplete. This tests the proposed pure decision logic only. It cannot validate the production Apps Script revision, actual Google routing, response storage, lock semantics, an abandoned browser or phone readability.
+
+The existing [offline validation](../09_form_validation/offline_validation_results.md) passed five Python groups against 38 labeled synthetic records, positional A/B schemas, missing ratings, invalid types, duplicate headers and code reconciliation. Its separate mock reservation exercised closed/locked/failure, same-token retry, fresh-token issuance and exhaustion. An abandoned session is represented by an issued slot without a response, as the source has no reclamation path. The live ledger has one such possible B issuance whose purpose remains unknown.
+
+No isolated Google Form or spreadsheet copy was created because a copied item ID would not resolve the original live destination and a copied response would add little beyond the current synthetic export tests. Mobile reading and both backend stores remain untested. A real device and read-only owner metadata are necessary before release. None of these test records represents a participant.
