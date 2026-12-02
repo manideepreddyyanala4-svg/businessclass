@@ -1,0 +1,11 @@
+# Consumer protection and documented practice
+
+| Primary source | Observed or documented practice | Scope |
+|---|---|---|
+| [US Federal Trade Commission, Bringing Dark Patterns to Light](https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf), 2022 | Staff taxonomy describes baseless countdown clocks that reset or disappear, creating a misleading appearance of urgency. | Staff examples support real-world plausibility. They are not evidence of the current scenario’s causal mechanism or legal status. |
+| [European Commission Consumer Protection Cooperation dark-pattern sweep](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/sweeps_en), 2022 sweep | Authorities screened 399 web shops and found fake countdowns on 42. 148 used at least one of the three screened dark-pattern categories. | Targeted compliance screen. Denominators describe the screened set and do not estimate global prevalence. |
+| [Competition and Consumer Commission of Singapore, three online retailers](https://www.ccs.gov.sg/media-and-events/newsroom/announcements-and-media-releases/three-online-retailers-caught-using-false-urgency-tactics-and-misleading-claims-to-pressure-shoppers/), 18 May 2026 | Regulator documented inaccurate urgency and scarcity cues, including a checkout timer implying a limited reservation at Origin Sleep. | Direct documented examples. Avoid drawing conclusions about the legal treatment of the classroom task in Taiwan. |
+| [UK Competition and Markets Authority, Emma Group case](https://www.gov.uk/cma-cases/emma-group-consumer-protection-case), case timeline | The regulator examined whether countdowns, high-demand claims and discounts misled consumers. | The case timeline distinguishes procedural stages. The existence of the case does not measure individual responses. |
+| [Mathur et al., shopping dark patterns project](https://webtransparency.cs.princeton.edu/dark-patterns/), 2019 | Website crawl documents countdown and urgency tactics, with underlying research links. | A sampling frame of websites differs from a sample of shoppers. |
+
+A displayed inconsistency in the classroom images can be interpreted in several ways. Real-world findings motivate the study without establishing how a participant understood the fictional offer.
