@@ -1,0 +1,12 @@
+# Documented retail environments
+
+| Platform and source | What the source establishes | How to use the example |
+|---|---|---|
+| [Amazon, Lightning Deals](https://www.aboutamazon.com/news/retail/how-to-find-amazon-lightning-deals?trk=article-ssr-frontend-pulse_little-text-block) | Amazon describes a limited quantity and time window. An offer can sell out before the clock expires. | A shopper can rationally act quickly. Time remaining and units remaining answer different questions. |
+| [Shopee Philippines, Flash Deals](https://help.shopee.ph/portal/4/article/81277-%5BFlash-Deals%5D-What-are-Flash-Deals) | Help center describes rotating time slots and prices excluding shipping. | A shopper might value the timing yet postpone checkout to inspect total cost. No reset documented. |
+| [Lazada Singapore, flash-sales listing](https://www.lazada.sg/tag/flash-sales/) | Listing contains advertised discounts, sold counts and ratings. | Multiple cues compete for attention in normal shopping. Listing alone cannot verify a timer or its truthfulness. |
+| [Temu, European Commission commitments](https://commission.europa.eu/document/download/11329077-9e92-4062-806d-e3eba2354e80_en#page=3) | Official document describes removal of pressure messages and countdowns from specified EU/EEA surfaces. | Geography, period and page type matter. Historical action is insufficient to assert current behavior on all surfaces. |
+| [Booking.com, December 2020 CPC factsheet](https://commission.europa.eu/document/download/3c6c97bc-8bac-4795-9161-386fe9293bd1_en?filename=factsheet-booking.com_enforcement_action_.pdf&prefLang=lt#page=1) | Authorities obtained changes to the presentation of prices, availability and offers. | Scarcity about a particular platform or date range can be mistaken for scarcity across the market. Hotel availability differs from deal expiry. |
+| [AliExpress shopper discussion](https://www.reddit.com/r/Aliexpress/comments/1sl5cet/am_i_doing_something_wrong_newbie_asking_a/) | A shopper reported a discount expiring at checkout. Commenters proposed explanations. | Self-report establishes the viewpoint. The retailer’s actual timing rule is unverified. |
+
+For independently documented misleading clocks, see [the Singapore, EU and US source records](../04_online_evidence/consumer_protection_sources.md). These platform examples give context. None measures the response to the two earbuds screenshots.

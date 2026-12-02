@@ -1,0 +1,21 @@
+data_status,scenario_id,assigned_arm,consent,enrolled,age18,english,recent_purchase,age,gender,residence,nationality,education,purchase_frequency,mock_participation_code,combined_confirmation,FOMO1,FOMO2,FOMO3,FOMO4,IBU1,IBU2,IBU3,checkout,CR1,CR2,CR3,CR4,MC1,MC2
+SYNTHETIC_TEST_DATA,PAIR-01,A,Yes,Yes,Yes,Yes,Yes,,,,,,4–6,OFFLINE-PAIR-01A,Yes,5,4,5,4,6,6,6,Continue to simulated checkout,6,6,6,6,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_TEST_DATA,PAIR-01,B,Yes,Yes,Yes,Yes,Yes,,,,,,4–6,OFFLINE-PAIR-01B,Yes,4,4,5,3,6,7,6,Continue to simulated checkout,5,5,5,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_TEST_DATA,PAIR-02,A,Yes,Yes,Yes,Yes,Yes,,,,,,7–10,OFFLINE-PAIR-02A,Yes,6,7,6,5,5,6,5,Leave the offer,6,6,6,6,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_TEST_DATA,PAIR-02,B,Yes,Yes,Yes,Yes,Yes,,,,,,7–10,OFFLINE-PAIR-02B,Yes,3,4,3,3,4,5,4,Leave the offer,3,2,3,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_TEST_DATA,PAIR-03,A,Yes,Yes,Yes,Yes,Yes,,,,,,11 or more,OFFLINE-PAIR-03A,Yes,4,4,3,3,4,4,4,Leave the offer,5,5,5,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_TEST_DATA,PAIR-03,B,Yes,Yes,Yes,Yes,Yes,,,,,,11 or more,OFFLINE-PAIR-03B,Yes,2,1,2,1,2,2,2,Leave the offer,2,1,2,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_TEST_DATA,PAIR-04,A,Yes,Yes,Yes,Yes,Yes,,,,,,2–3,OFFLINE-PAIR-04A,Yes,3,4,3,2,3,4,4,Leave the offer,5,5,5,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_TEST_DATA,PAIR-04,B,Yes,Yes,Yes,Yes,Yes,,,,,,2–3,OFFLINE-PAIR-04B,Yes,6,5,6,5,6,7,6,Continue to simulated checkout,5,5,4,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_TEST_DATA,PAIR-05,A,Yes,Yes,Yes,Yes,Yes,,,,,,1,OFFLINE-PAIR-05A,Yes,1,2,1,1,1,2,1,Leave the offer,6,7,6,6,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_TEST_DATA,PAIR-05,B,Yes,Yes,Yes,Yes,Yes,,,,,,1,OFFLINE-PAIR-05B,Yes,1,2,1,1,1,1,1,Leave the offer,5,5,4,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_TEST_DATA,PAIR-06,A,Yes,Yes,Yes,Yes,Yes,,,,,,7–10,OFFLINE-PAIR-06A,Yes,2,3,3,2,5,6,5,Continue to simulated checkout,6,6,6,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_TEST_DATA,PAIR-06,B,Yes,Yes,Yes,Yes,Yes,,,,,,7–10,OFFLINE-PAIR-06B,Yes,2,3,2,2,5,6,5,Continue to simulated checkout,2,2,3,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_TEST_DATA,PAIR-07,A,Yes,Yes,Yes,Yes,Yes,,,,,,2–3,OFFLINE-PAIR-07A,Yes,4,4,3,3,4,5,4,Leave the offer,5,5,5,4,Cannot tell,05:00
+SYNTHETIC_TEST_DATA,PAIR-07,B,Yes,Yes,Yes,Yes,Yes,,,,,,2–3,OFFLINE-PAIR-07B,Yes,4,4,3,3,4,5,4,Leave the offer,5,5,5,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_TEST_DATA,PAIR-08,A,Yes,Yes,Yes,Yes,Yes,,,,,,1,OFFLINE-PAIR-08A,Yes,3,4,4,2,4,4,4,Leave the offer,4,,4,4,Cannot tell,Cannot remember
+SYNTHETIC_TEST_DATA,PAIR-08,B,Yes,Yes,Yes,Yes,Yes,,,,,,1,OFFLINE-PAIR-08B,Yes,3,4,,2,3,4,4,Leave the offer,4,4,4,4,Cannot tell,Cannot remember
+SYNTHETIC_TEST_DATA,PAIR-09,A,Yes,Yes,Yes,Yes,Yes,,,,,,7–10,OFFLINE-PAIR-09A,Yes,5,6,5,4,5,6,5,Leave the offer,6,6,6,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_TEST_DATA,PAIR-09,B,Yes,Yes,Yes,Yes,Yes,,,,,,7–10,OFFLINE-PAIR-09B,Yes,6,6,5,5,6,7,6,Leave the offer,2,2,3,2,Appeared to restart / show more time than expected,01:00
+SYNTHETIC_TEST_DATA,PAIR-10,A,Yes,Yes,Yes,Yes,Yes,,,,,,2–3,OFFLINE-PAIR-10A,Yes,2,2,2,2,6,7,6,Continue to simulated checkout,5,5,5,5,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_TEST_DATA,PAIR-10,B,Yes,Yes,Yes,Yes,Yes,,,,,,2–3,OFFLINE-PAIR-10B,Yes,2,2,2,2,6,7,6,Continue to simulated checkout,4,4,4,3,Appeared to restart / show more time than expected,05:00

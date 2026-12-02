@@ -1,0 +1,10 @@
+# Adversarial audit and remaining questions
+
+1. **Could a signed result reverse?** Yes. Positive field effects and negative stated-intention effects involve different cues, baselines, prices, products and stakes. The review yields no defensible prior point estimate for B minus A.
+2. **What if nobody noticed a mismatch until MC1?** MC1 still invites calculating it. No gaze, latency or spontaneous explanation distinguishes online recognition from recognition induced by the question.
+3. **What if trust and urge correlate strongly?** Ownership, valuation, response style and order can affect both. CR follows checkout. A strong correlation cannot identify mediation or merchant intent.
+4. **What if H2 is near zero?** Evaluate CI, missingness, endpoint range and routing first. Heterogeneity and cancellation are possible, but a null average cannot establish two hidden subgroups.
+5. **What remains unverifiable?** Private professor approval, active deployment and export linkage remain as in the [release audit](../07_next_steps/unresolved_issues.md). Some primary sources exposed abstracts only; per-study Ns, estimates, transcript timestamps and original wording of Stevens Table 2 remain unresolved where marked.
+6. **Why not estimate synthetic validity?** A matching story and a plausible response vector demonstrate logical possibility. Frequencies, covariances, item reliability and behavior need independent human observations. No hypothesis test on simulated cases estimates a participant effect.
+
+**Next scientific stage:** In a separate approved pilot, obtain spontaneous descriptions after the unaided task and ask what “act soon,” “anxious,” “truthful,” “continue,” and rating 4 meant. Probe the arithmetic only after the unaided account. Record whether attention fell on the first number, the price or the product. Keep probes and pilot outcomes outside the main study. Resolve the known eligibility route and verify export/version mapping before real recruitment. Preserve H2 and the prespecified scoring plan.
