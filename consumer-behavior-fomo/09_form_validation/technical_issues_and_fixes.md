@@ -1,0 +1,13 @@
+# Findings and minimum corrections
+
+| Class | Finding and evidence | Consequence | Minimum correction and authority |
+|---|---|---|---|
+| A · data import | Row 1 has 124 A / 43 B nonempty headers. The first urge item has five A locations and two B locations. Header notes/hyperlinks yielded no item binding. | Selecting the first, last or identically positioned field can silently remove or misattribute the primary outcome. | Candidate dictionary and rejecting offline importer completed. Verify active destination and item binding privately. No instrument change needed for a read-only export. |
+| A · deployment | Source revision and ledger agree on intended structure. Current web-app version and form/destination property bindings lack owner verification. | Correct source code can coexist with a stale deployed revision or destination. | Record deployment version and both destination IDs privately and retrieve response counts using read-only owner access. Publish only aggregate results. |
+| A · record integrity | First B reservation has complete issuance metadata but newest response tabs contain zero timestamps. | A slot can be spent without analyzable data. | Establish provenance privately. Keep issuance distinct from completion. Leave reservation intact. Changing stop/replacement policy needs approval. |
+| B · eligibility | Any single No can be overridden by the final Yes route. The No gate leads to submission. | Ineligible people can see the stimulus and screen-outs may leave answers. | Enforce the individual criteria and approve the negative route and retention policy. |
+| B · assignment | Reservation precedes consent and screening. Manuscript §3.5 says the reverse. | Declines and abandonment draw down the 50-assignment pool, potentially differently across arms. | Confirm the manuscript sequence or obtain explicit amendment before fixing production. |
+| B · privacy and sequence | Editable linked code, revised consent and early demographics differ from review materials. | Withdrawal explanation, access to linked data and pre-stimulus context may differ from what was reviewed. | Confirm code use, disclosure, access, retention, demographic order and signed-off version. |
+| C · presentation | Similar items can feel repetitive. Reduced-width image legibility has not been observed on a phone. | Respondents could skim or misread the earlier timer. | Carry out the manuscript phone pretest. Any subsequent scale or image edit requires substantive review. |
+
+The audit created documentation, a verified positional inventory and executable offline checks. It made no production correction. Editing the Forms, rebuilding them from the builder, opening recruitment or changing an allocation record would exceed what the evidence supports.

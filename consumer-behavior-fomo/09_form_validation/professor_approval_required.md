@@ -1,0 +1,7 @@
+# Decision needed before recruitment
+
+**Proposed decision for the professor:** May we follow Chapters 1–3 §3.5 by taking voluntary consent and checking all four existing eligibility criteria before issuing a concealed A/B slot, with a defined exit on any No? Please confirm whether screen-out answers may be retained, whether a private retry/code crosswalk is permissible, and whether the early background questions and revised consent/debrief are approved.
+
+The review questionnaire placed optional demographics later and offered Yes/No consent. The live Forms ask demographics first and tell a person who declines to close. The manuscript describes group-level accounting and no person-to-response key; the software links browser reservations to submitted codes. A code alone does not imply a named participant. Document precisely what is linkable, who can access it and which withdrawal promises the procedure supports.
+
+The manuscript target is 50 assignments (~25/arm), with no selective replacement. A previously reported larger aspiration is not an amendment. Establish the first issued slot's origin before defining the actual recruitment denominator. Confirm institutional approval/exemption **if applicable**, approved contact and the particular instrument version. Prior project records contain reported professor concern about the independent variable, but no direct approval of these deployment differences was recovered. No extra approval is needed merely to count headers or validate offline fixtures.
