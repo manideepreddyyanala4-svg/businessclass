@@ -1,0 +1,3 @@
+condition,visit1_clock,visit1_countdown,implied_deadline_visit1,visit2_clock,visit2_countdown,implied_deadline_visit2,elapsed_minutes,original_price_NTD,offer_price_NTD,discount_NTD,discount_pct
+A,14:00,09:00,14:09,14:04,05:00,14:09,4,999,699,300,30.03
+B,14:00,01:00,14:01,14:04,05:00,14:09,4,999,699,300,30.03

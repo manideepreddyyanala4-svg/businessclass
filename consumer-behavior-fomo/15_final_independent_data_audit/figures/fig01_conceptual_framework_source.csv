@@ -1,0 +1,7 @@
+element,text
+treatment,A 09:00->05:00 vs B 01:00->05:00; NT$999->NT$699; 14:00->14:04
+H2 primary,IBU B-A (Welch)
+H1 secondary,FOMO B-A (Welch)
+H3 exploratory,"a x b, 5,000 stratified bootstrap draws; association only"
+exploratory,CR B-A; checkout Fisher exact
+descriptive,MC1 within arm; MC2 within arm

@@ -1,0 +1,7 @@
+scenario,quantity,value
+fomo_only,total urge B − A,0.004476666666667128
+fomo_only,'indirect' a × b,-0.5643213282285399
+fomo_only,'direct' c′,0.568797994895207
+null_shared_drivers_off,total urge B − A,-0.00012499999999970868
+null_shared_drivers_off,'indirect' a × b,1.7049128283429665e-06
+null_shared_drivers_off,'direct' c′,-0.00012670491282805164

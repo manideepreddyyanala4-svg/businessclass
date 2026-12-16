@@ -1,0 +1,15 @@
+item,option,condition,count,percent
+MC1,Continued counting down in line with elapsed time,A,39,52.0
+MC1,Continued counting down in line with elapsed time,B,9,12.0
+MC1,Appeared to restart / show more time than expected,A,7,9.333333333333334
+MC1,Appeared to restart / show more time than expected,B,42,56.00000000000001
+MC1,Cannot tell,A,29,38.666666666666664
+MC1,Cannot tell,B,24,32.0
+MC2,05:00,A,54,72.0
+MC2,05:00,B,50,66.66666666666666
+MC2,09:00,A,4,5.333333333333334
+MC2,09:00,B,0,0.0
+MC2,01:00,A,2,2.666666666666667
+MC2,01:00,B,8,10.666666666666668
+MC2,Cannot remember,A,15,20.0
+MC2,Cannot remember,B,17,22.666666666666664
