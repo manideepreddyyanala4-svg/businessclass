@@ -1,0 +1,47 @@
+{
+  "description": "Independent regeneration of committed outcome cells from stored draws",
+  "scenarios": {
+    "kb_mixture": {
+      "file": "synthetic_records_150.csv",
+      "records": 150,
+      "cells_compared": 2100,
+      "mismatches": 0,
+      "first_mismatches": [],
+      "trace_max_abs_difference": {
+        "p_notice": 5.551115123125783e-17,
+        "latent_fomo": 8.881784197001252e-16,
+        "latent_urge": 2.220446049250313e-16,
+        "latent_credibility": 0.0,
+        "checkout_probability": 5.551115123125783e-17,
+        "shift_FOMO": 5.551115123125783e-17,
+        "shift_IBU": 5.551115123125783e-17,
+        "shift_CR": 0.0,
+        "shift_CHECKOUT": 0.0
+      },
+      "compares_panels_identical": true,
+      "trace_ok": true
+    },
+    "null": {
+      "file": "comparison_null_records.csv",
+      "records": 150,
+      "cells_compared": 2100,
+      "mismatches": 0,
+      "first_mismatches": []
+    },
+    "carryover_dominant": {
+      "file": "comparison_carryover_dominant_records.csv",
+      "records": 150,
+      "cells_compared": 2100,
+      "mismatches": 0,
+      "first_mismatches": []
+    },
+    "distrust_dominant": {
+      "file": "comparison_distrust_dominant_records.csv",
+      "records": 150,
+      "cells_compared": 2100,
+      "mismatches": 0,
+      "first_mismatches": []
+    }
+  },
+  "all_cells_reproduced": true
+}
