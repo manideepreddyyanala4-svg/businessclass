@@ -1,0 +1,151 @@
+data_status,batch_id,scenario,synthetic_id,profile_id,assigned_arm,FOMO1,FOMO2,FOMO3,FOMO4,IBU1,IBU2,IBU3,CHECKOUT,CR1,CR2,CR3,CR4,MC1,MC2
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0001,PROF-V2B1-0001,A,1,4,4,4,1,4,3,Continue to simulated checkout,5,5,4,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0002,PROF-V2B1-0002,B,7,7,7,3,5,6,5,Leave the offer,7,7,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0003,PROF-V2B1-0003,B,4,3,4,4,5,3,4,Leave the offer,3,1,5,1,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0004,PROF-V2B1-0004,A,5,4,4,3,5,5,2,Leave the offer,4,2,4,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0005,PROF-V2B1-0005,B,4,5,7,6,6,3,4,Continue to simulated checkout,6,6,5,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0006,PROF-V2B1-0006,B,5,4,6,5,1,1,3,Leave the offer,7,4,3,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0007,PROF-V2B1-0007,B,3,1,4,2,4,7,3,Leave the offer,5,5,5,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0008,PROF-V2B1-0008,B,7,5,6,2,4,5,3,Leave the offer,5,5,7,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0009,PROF-V2B1-0009,A,7,7,6,6,7,7,6,Continue to simulated checkout,2,3,5,1,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0010,PROF-V2B1-0010,A,3,2,4,2,4,3,4,Continue to simulated checkout,1,3,4,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0011,PROF-V2B1-0011,B,3,1,2,3,1,1,3,Leave the offer,2,5,3,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0012,PROF-V2B1-0012,B,3,2,2,3,2,3,4,Leave the offer,3,3,3,3,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0013,PROF-V2B1-0013,B,3,1,3,2,3,4,5,Leave the offer,2,1,1,3,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0014,PROF-V2B1-0014,A,7,7,6,7,3,4,3,Leave the offer,7,7,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0015,PROF-V2B1-0015,A,3,4,4,3,1,2,1,Leave the offer,2,1,4,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0016,PROF-V2B1-0016,A,2,4,4,1,4,2,5,Leave the offer,3,1,6,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0017,PROF-V2B1-0017,B,3,4,4,2,2,4,1,Continue to simulated checkout,6,4,5,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0018,PROF-V2B1-0018,A,3,5,1,1,2,3,3,Leave the offer,4,5,5,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0019,PROF-V2B1-0019,B,1,2,3,2,4,3,2,Leave the offer,7,3,6,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0020,PROF-V2B1-0020,A,7,7,5,6,3,6,5,Continue to simulated checkout,7,7,4,7,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0021,PROF-V2B1-0021,B,5,4,6,2,2,4,3,Leave the offer,5,5,6,6,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0022,PROF-V2B1-0022,B,5,5,6,6,4,5,4,Continue to simulated checkout,5,5,6,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0023,PROF-V2B1-0023,B,2,3,5,4,1,1,3,Continue to simulated checkout,4,4,5,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0024,PROF-V2B1-0024,A,1,2,1,1,1,1,1,Continue to simulated checkout,3,3,2,1,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0025,PROF-V2B1-0025,A,5,4,6,3,6,7,7,Continue to simulated checkout,2,3,5,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0026,PROF-V2B1-0026,A,5,7,5,6,4,3,1,Leave the offer,7,6,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0027,PROF-V2B1-0027,A,5,4,4,2,3,4,4,Leave the offer,7,4,6,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0028,PROF-V2B1-0028,A,4,6,4,4,4,6,4,Leave the offer,5,2,2,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0029,PROF-V2B1-0029,B,1,1,3,1,4,5,2,Leave the offer,4,2,2,6,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0030,PROF-V2B1-0030,B,7,7,7,7,6,7,6,Leave the offer,5,5,7,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0031,PROF-V2B1-0031,B,4,1,1,2,4,4,6,Leave the offer,1,1,2,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0032,PROF-V2B1-0032,A,3,6,5,3,2,4,2,Leave the offer,1,5,3,1,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0033,PROF-V2B1-0033,B,3,4,3,4,6,4,5,Leave the offer,6,1,4,5,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0034,PROF-V2B1-0034,A,5,5,6,5,5,4,6,Leave the offer,7,5,5,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0035,PROF-V2B1-0035,A,5,4,7,2,1,4,3,Continue to simulated checkout,7,6,7,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0036,PROF-V2B1-0036,B,4,2,1,5,3,5,2,Leave the offer,4,6,3,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0037,PROF-V2B1-0037,B,6,3,7,4,2,2,2,Leave the offer,6,6,5,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0038,PROF-V2B1-0038,B,5,3,6,4,2,3,3,Leave the offer,5,1,3,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0039,PROF-V2B1-0039,B,3,4,5,3,6,6,2,Leave the offer,4,2,4,2,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0040,PROF-V2B1-0040,A,3,5,4,5,3,1,3,Leave the offer,7,5,4,2,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0041,PROF-V2B1-0041,A,6,4,5,3,6,4,6,Leave the offer,7,6,6,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0042,PROF-V2B1-0042,B,1,3,1,1,1,3,1,Leave the offer,3,3,3,2,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0043,PROF-V2B1-0043,B,1,2,3,5,1,3,1,Continue to simulated checkout,4,2,2,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0044,PROF-V2B1-0044,A,4,4,3,5,7,7,6,Continue to simulated checkout,3,3,3,2,Cannot tell,01:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0045,PROF-V2B1-0045,B,4,4,6,4,5,4,3,Continue to simulated checkout,2,4,3,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0046,PROF-V2B1-0046,B,1,4,2,3,6,1,1,Continue to simulated checkout,1,2,4,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0047,PROF-V2B1-0047,B,3,2,4,1,2,4,2,Continue to simulated checkout,5,6,3,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0048,PROF-V2B1-0048,A,1,3,3,2,3,3,1,Leave the offer,5,5,5,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0049,PROF-V2B1-0049,B,3,6,5,5,6,7,7,Leave the offer,5,3,6,6,Appeared to restart / show more time than expected,01:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0050,PROF-V2B1-0050,B,1,1,1,3,2,4,3,Leave the offer,3,2,1,4,Cannot tell,01:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0051,PROF-V2B1-0051,A,3,5,2,2,2,1,1,Leave the offer,2,4,4,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0052,PROF-V2B1-0052,A,5,3,6,3,6,6,5,Leave the offer,3,2,3,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0053,PROF-V2B1-0053,A,1,1,1,1,3,1,2,Leave the offer,3,2,2,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0054,PROF-V2B1-0054,A,6,5,5,7,6,6,5,Leave the offer,3,2,5,7,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0055,PROF-V2B1-0055,B,6,4,7,5,6,7,3,Leave the offer,4,2,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0056,PROF-V2B1-0056,B,2,2,4,3,4,1,1,Leave the offer,6,3,6,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0057,PROF-V2B1-0057,B,4,5,3,1,5,7,6,Leave the offer,7,7,3,7,Appeared to restart / show more time than expected,01:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0058,PROF-V2B1-0058,A,4,7,7,4,6,4,6,Continue to simulated checkout,4,3,6,5,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0059,PROF-V2B1-0059,B,6,7,4,4,5,3,5,Leave the offer,6,2,1,2,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0060,PROF-V2B1-0060,B,3,4,4,3,5,5,4,Continue to simulated checkout,3,4,4,5,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0061,PROF-V2B1-0061,B,3,5,4,5,5,4,2,Leave the offer,5,5,5,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0062,PROF-V2B1-0062,A,5,5,3,4,2,3,4,Leave the offer,6,6,2,2,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0063,PROF-V2B1-0063,B,4,3,5,3,6,3,5,Leave the offer,4,5,7,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0064,PROF-V2B1-0064,A,4,3,5,1,5,5,2,Continue to simulated checkout,3,3,1,3,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0065,PROF-V2B1-0065,A,4,4,2,5,5,3,3,Leave the offer,4,5,4,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0066,PROF-V2B1-0066,B,4,4,6,6,3,6,3,Continue to simulated checkout,5,5,4,7,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0067,PROF-V2B1-0067,B,3,3,7,4,6,4,2,Leave the offer,5,4,4,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0068,PROF-V2B1-0068,B,7,6,7,4,3,4,6,Continue to simulated checkout,6,3,6,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0069,PROF-V2B1-0069,A,4,4,4,1,3,2,4,Leave the offer,3,1,4,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0070,PROF-V2B1-0070,A,5,3,5,4,6,5,2,Continue to simulated checkout,5,4,3,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0071,PROF-V2B1-0071,A,3,2,4,2,2,2,2,Leave the offer,4,4,6,6,Cannot tell,09:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0072,PROF-V2B1-0072,A,5,2,5,3,1,1,2,Leave the offer,3,4,1,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0073,PROF-V2B1-0073,A,7,7,7,5,4,3,6,Continue to simulated checkout,4,6,3,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0074,PROF-V2B1-0074,B,7,4,6,7,6,2,4,Leave the offer,7,5,5,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0075,PROF-V2B1-0075,B,2,7,4,5,2,5,3,Continue to simulated checkout,5,2,3,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0076,PROF-V2B1-0076,A,4,6,3,4,4,4,4,Continue to simulated checkout,5,3,5,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0077,PROF-V2B1-0077,B,1,3,2,4,5,6,4,Continue to simulated checkout,2,5,4,6,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0078,PROF-V2B1-0078,A,2,2,1,1,6,2,4,Leave the offer,3,3,4,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0079,PROF-V2B1-0079,B,5,5,4,4,1,2,1,Leave the offer,4,2,5,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0080,PROF-V2B1-0080,A,4,3,7,5,4,5,2,Continue to simulated checkout,7,5,4,6,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0081,PROF-V2B1-0081,B,2,1,4,1,7,4,2,Leave the offer,5,3,2,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0082,PROF-V2B1-0082,A,2,2,3,3,1,2,1,Leave the offer,5,4,3,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0083,PROF-V2B1-0083,A,3,5,6,4,4,2,3,Continue to simulated checkout,5,4,4,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0084,PROF-V2B1-0084,B,2,5,4,1,3,5,5,Continue to simulated checkout,4,4,3,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0085,PROF-V2B1-0085,B,5,5,7,7,2,4,4,Continue to simulated checkout,4,4,5,5,Cannot tell,01:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0086,PROF-V2B1-0086,A,4,3,7,2,5,6,5,Leave the offer,6,4,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0087,PROF-V2B1-0087,A,4,3,3,2,3,3,3,Continue to simulated checkout,3,2,2,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0088,PROF-V2B1-0088,B,7,5,6,2,3,4,3,Leave the offer,5,3,2,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0089,PROF-V2B1-0089,B,4,5,5,2,1,1,2,Leave the offer,5,6,6,5,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0090,PROF-V2B1-0090,A,5,4,4,3,2,5,4,Leave the offer,4,4,4,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0091,PROF-V2B1-0091,A,5,7,6,4,2,1,5,Leave the offer,5,4,3,3,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0092,PROF-V2B1-0092,A,2,3,3,2,1,2,5,Continue to simulated checkout,5,4,1,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0093,PROF-V2B1-0093,B,3,1,1,4,1,2,4,Continue to simulated checkout,3,3,3,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0094,PROF-V2B1-0094,A,3,3,5,3,4,2,3,Leave the offer,4,6,2,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0095,PROF-V2B1-0095,A,6,4,6,4,7,4,7,Continue to simulated checkout,5,3,4,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0096,PROF-V2B1-0096,A,5,7,6,3,5,5,4,Leave the offer,5,4,3,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0097,PROF-V2B1-0097,A,2,2,6,3,3,5,3,Continue to simulated checkout,4,4,3,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0098,PROF-V2B1-0098,B,6,6,6,7,4,5,4,Continue to simulated checkout,6,5,6,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0099,PROF-V2B1-0099,B,5,2,2,4,4,2,3,Leave the offer,4,2,3,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0100,PROF-V2B1-0100,A,5,5,4,4,4,4,3,Leave the offer,4,7,6,6,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0101,PROF-V2B1-0101,A,5,4,7,5,5,2,2,Leave the offer,3,4,6,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0102,PROF-V2B1-0102,B,3,3,1,3,2,3,2,Leave the offer,6,5,4,7,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0103,PROF-V2B1-0103,B,7,6,7,6,6,6,3,Leave the offer,5,5,5,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0104,PROF-V2B1-0104,B,5,5,5,4,4,6,7,Continue to simulated checkout,3,1,3,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0105,PROF-V2B1-0105,A,7,5,6,4,5,3,4,Leave the offer,7,7,7,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0106,PROF-V2B1-0106,B,6,4,2,7,4,5,3,Leave the offer,5,4,3,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0107,PROF-V2B1-0107,B,2,3,2,2,3,3,1,Leave the offer,4,4,5,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0108,PROF-V2B1-0108,B,6,2,4,2,4,5,4,Leave the offer,4,5,2,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0109,PROF-V2B1-0109,B,5,4,6,5,5,6,6,Continue to simulated checkout,4,2,5,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0110,PROF-V2B1-0110,A,3,5,4,4,4,3,4,Continue to simulated checkout,4,5,4,5,Continued counting down in line with elapsed time,01:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0111,PROF-V2B1-0111,A,2,2,1,1,5,4,4,Leave the offer,5,5,4,4,Cannot tell,09:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0112,PROF-V2B1-0112,A,5,6,6,6,2,5,4,Leave the offer,6,4,5,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0113,PROF-V2B1-0113,A,6,6,7,7,1,4,5,Leave the offer,5,4,4,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0114,PROF-V2B1-0114,A,5,3,1,2,4,5,4,Leave the offer,3,2,3,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0115,PROF-V2B1-0115,A,4,3,5,1,6,1,1,Continue to simulated checkout,3,4,4,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0116,PROF-V2B1-0116,B,7,4,4,4,5,3,6,Leave the offer,7,6,4,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0117,PROF-V2B1-0117,B,5,4,3,3,3,3,1,Leave the offer,5,3,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0118,PROF-V2B1-0118,A,7,7,4,5,6,5,4,Leave the offer,6,4,6,6,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0119,PROF-V2B1-0119,B,2,5,6,3,5,7,5,Continue to simulated checkout,6,6,5,3,Continued counting down in line with elapsed time,01:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0120,PROF-V2B1-0120,B,3,5,5,6,2,1,1,Leave the offer,7,7,5,7,Continued counting down in line with elapsed time,01:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0121,PROF-V2B1-0121,A,5,7,6,1,3,5,2,Continue to simulated checkout,3,4,3,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0122,PROF-V2B1-0122,A,1,1,1,1,1,1,1,Leave the offer,4,1,4,2,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0123,PROF-V2B1-0123,B,3,3,4,3,4,5,3,Continue to simulated checkout,4,7,3,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0124,PROF-V2B1-0124,B,6,5,4,3,4,3,4,Continue to simulated checkout,5,6,4,7,Appeared to restart / show more time than expected,01:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0125,PROF-V2B1-0125,A,4,4,2,3,3,5,3,Continue to simulated checkout,2,3,2,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0126,PROF-V2B1-0126,A,5,4,5,3,2,1,3,Leave the offer,7,7,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0127,PROF-V2B1-0127,A,5,4,4,4,4,4,3,Leave the offer,3,5,4,4,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0128,PROF-V2B1-0128,A,5,3,3,1,4,3,3,Leave the offer,4,3,4,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0129,PROF-V2B1-0129,A,4,4,4,4,6,7,6,Continue to simulated checkout,3,6,3,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0130,PROF-V2B1-0130,A,1,2,3,3,3,2,1,Leave the offer,7,6,4,6,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0131,PROF-V2B1-0131,B,1,2,1,2,1,5,3,Continue to simulated checkout,4,2,5,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0132,PROF-V2B1-0132,A,3,1,1,2,2,1,1,Leave the offer,4,5,5,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0133,PROF-V2B1-0133,B,7,5,4,5,3,5,2,Leave the offer,6,5,4,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0134,PROF-V2B1-0134,A,5,2,4,4,2,5,2,Leave the offer,3,3,4,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0135,PROF-V2B1-0135,B,1,1,3,2,1,5,3,Leave the offer,7,7,5,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0136,PROF-V2B1-0136,B,3,2,5,4,4,4,1,Leave the offer,6,3,5,4,Continued counting down in line with elapsed time,01:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0137,PROF-V2B1-0137,B,1,1,1,1,1,1,1,Leave the offer,2,3,1,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0138,PROF-V2B1-0138,A,6,5,5,4,4,4,7,Continue to simulated checkout,4,6,4,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0139,PROF-V2B1-0139,B,3,2,2,1,5,4,3,Leave the offer,7,7,7,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0140,PROF-V2B1-0140,B,5,4,5,6,5,7,7,Leave the offer,7,6,7,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0141,PROF-V2B1-0141,A,1,1,1,1,2,3,2,Leave the offer,2,3,6,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0142,PROF-V2B1-0142,A,2,4,2,6,5,6,6,Leave the offer,1,2,4,1,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0143,PROF-V2B1-0143,A,6,6,4,6,6,6,5,Leave the offer,3,5,2,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0144,PROF-V2B1-0144,B,5,7,6,5,3,1,1,Leave the offer,4,5,3,5,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0145,PROF-V2B1-0145,B,7,3,4,5,5,3,6,Continue to simulated checkout,3,4,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0146,PROF-V2B1-0146,B,5,7,5,7,3,7,4,Leave the offer,3,6,4,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0147,PROF-V2B1-0147,A,6,6,7,5,6,6,3,Continue to simulated checkout,4,2,2,5,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-B-0148,PROF-V2B1-0148,B,2,4,2,3,2,1,1,Leave the offer,3,2,6,4,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0149,PROF-V2B1-0149,A,3,4,5,5,4,4,2,Leave the offer,3,4,2,4,Cannot tell,09:00
+SYNTHETIC_CLASSROOM_SIMULATION_V2,V2B1,null,SYN-V2B1-null-A-0150,PROF-V2B1-0150,A,2,3,6,3,1,1,7,Continue to simulated checkout,7,7,6,6,Continued counting down in line with elapsed time,Cannot remember

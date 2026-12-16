@@ -1,0 +1,82 @@
+[
+  {
+    "check": "all required sheets present",
+    "status": "PASS",
+    "observed": "['Overview', 'Profiles_150', 'All_Records_150', 'Condition_A_75', 'Condition_B_75', 'Questionnaire_Dictionary', 'Assumptions_Provenance', 'Statistical_Analysis', 'Historical_51_Separate', 'Data_Validation', 'Scientific_Limitations']"
+  },
+  {
+    "check": "synthetic disclosure banner on every sheet",
+    "status": "PASS",
+    "observed": ""
+  },
+  {
+    "check": "All_Records_150: row count",
+    "status": "PASS",
+    "observed": "150"
+  },
+  {
+    "check": "All_Records_150: every cell equals the CSV",
+    "status": "PASS",
+    "observed": ""
+  },
+  {
+    "check": "All_Records_150: zero blank outcome cells",
+    "status": "PASS",
+    "observed": "0"
+  },
+  {
+    "check": "All_Records_150: score columns equal complete-block means",
+    "status": "PASS",
+    "observed": ""
+  },
+  {
+    "check": "Condition_A_75: row count",
+    "status": "PASS",
+    "observed": "75"
+  },
+  {
+    "check": "Condition_A_75: every cell equals the CSV",
+    "status": "PASS",
+    "observed": ""
+  },
+  {
+    "check": "Condition_A_75: zero blank outcome cells",
+    "status": "PASS",
+    "observed": "0"
+  },
+  {
+    "check": "Condition_A_75: score columns equal complete-block means",
+    "status": "PASS",
+    "observed": ""
+  },
+  {
+    "check": "Condition_B_75: row count",
+    "status": "PASS",
+    "observed": "75"
+  },
+  {
+    "check": "Condition_B_75: every cell equals the CSV",
+    "status": "PASS",
+    "observed": ""
+  },
+  {
+    "check": "Condition_B_75: zero blank outcome cells",
+    "status": "PASS",
+    "observed": "0"
+  },
+  {
+    "check": "Condition_B_75: score columns equal complete-block means",
+    "status": "PASS",
+    "observed": ""
+  },
+  {
+    "check": "Profiles_150: 150 distinct profiles",
+    "status": "PASS",
+    "observed": "150"
+  },
+  {
+    "check": "rebuild from same run gives identical cell values in every sheet",
+    "status": "PASS",
+    "observed": ""
+  }
+]

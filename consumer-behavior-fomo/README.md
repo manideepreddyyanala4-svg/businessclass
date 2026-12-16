@@ -17,6 +17,7 @@ Research knowledge base for the Asia University Consumer Behavior Research class
 | [Analysis plan](07_next_steps/analysis_plan.md) | Scoring, missingness, treatment contrasts and reporting |
 | [Extended evidence audit](11_extended_evidence_audit/README.md) | 25 evidence entries, 32 published results, paper reviews |
 | [Reproducible simulation](12_reproducible_simulation/README.md) | Frozen V1 seeded ordinal scenario generator and examples |
+| [Classroom simulation V2](14_classroom_simulation_v2/README.md) | 150 new SYNTHETIC profiles (75/75), Excel workbook, predeclared generation, validation |
 | [Independent scientific review](13_independent_scientific_review/README.md) | Two independent audits, the human-behaviour knowledge base, the final methodology and the Codex V2 specification |
 
 **Evidence convention.** “Verified live” means observed in the published form definition or current spreadsheet read. “Documented” means present in a named project record. “Reported” identifies feedback or earlier observations recovered from the conversation. Literature cards distinguish methods/results inspected from abstract-only verification. Behavioral interpretations are provisional. Every CSV row is marked `SYNTHETIC_TEST_DATA` and for offline QA only.

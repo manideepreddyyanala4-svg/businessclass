@@ -1,0 +1,268 @@
+[
+  {
+    "group": "structure",
+    "check": "record count",
+    "expected": "150",
+    "observed": "150",
+    "status": "PASS"
+  },
+  {
+    "group": "structure",
+    "check": "Condition A records",
+    "expected": "75",
+    "observed": "75",
+    "status": "PASS"
+  },
+  {
+    "group": "structure",
+    "check": "Condition B records",
+    "expected": "75",
+    "observed": "75",
+    "status": "PASS"
+  },
+  {
+    "group": "structure",
+    "check": "blank questionnaire outcome cells (14 fields x 150)",
+    "expected": "0",
+    "observed": "0",
+    "status": "PASS"
+  },
+  {
+    "group": "structure",
+    "check": "all records labelled synthetic",
+    "expected": "SYNTHETIC_CLASSROOM_SIMULATION_V2",
+    "observed": "{'SYNTHETIC_CLASSROOM_SIMULATION_V2'}",
+    "status": "PASS"
+  },
+  {
+    "group": "structure",
+    "check": "unique synthetic IDs",
+    "expected": "150",
+    "observed": "150",
+    "status": "PASS"
+  },
+  {
+    "group": "structure",
+    "check": "unique profile IDs",
+    "expected": "150",
+    "observed": "150",
+    "status": "PASS"
+  },
+  {
+    "group": "structure",
+    "check": "valid response domains and field order",
+    "expected": "validate_rows passes",
+    "observed": "passed",
+    "status": "PASS"
+  },
+  {
+    "group": "structure",
+    "check": "identical 14-answer vectors across different profiles",
+    "expected": "reported (chance coincidence allowed)",
+    "observed": "0 vector(s) repeated",
+    "status": "PASS"
+  },
+  {
+    "group": "structure",
+    "check": "duplicate profile configurations",
+    "expected": "0",
+    "observed": "0",
+    "status": "PASS"
+  },
+  {
+    "group": "structure",
+    "check": "no consent/timestamp/demographic/real-ID fields",
+    "expected": "absent",
+    "observed": "absent",
+    "status": "PASS"
+  },
+  {
+    "group": "assignment",
+    "check": "records match frozen assignment file",
+    "expected": "all 150",
+    "observed": "150",
+    "status": "PASS"
+  },
+  {
+    "group": "assignment",
+    "check": "assignment reproducible from documented seed",
+    "expected": "identical",
+    "observed": "True",
+    "status": "PASS"
+  },
+  {
+    "group": "balance (descriptive)",
+    "check": "randomization balance of profile value 'attention' (SMD B-A)",
+    "expected": "reported; chance imbalance expected, |SMD| > 0.25 flagged in text",
+    "observed": "-0.271",
+    "status": "PASS"
+  },
+  {
+    "group": "balance (descriptive)",
+    "check": "randomization balance of profile value 'product_appeal' (SMD B-A)",
+    "expected": "reported; chance imbalance expected, |SMD| > 0.25 flagged in text",
+    "observed": "-0.072",
+    "status": "PASS"
+  },
+  {
+    "group": "balance (descriptive)",
+    "check": "randomization balance of profile value 'spending_room' (SMD B-A)",
+    "expected": "reported; chance imbalance expected, |SMD| > 0.25 flagged in text",
+    "observed": "-0.047",
+    "status": "PASS"
+  },
+  {
+    "group": "balance (descriptive)",
+    "check": "randomization balance of profile value 'agreement_style' (SMD B-A)",
+    "expected": "reported; chance imbalance expected, |SMD| > 0.25 flagged in text",
+    "observed": "-0.213",
+    "status": "PASS"
+  },
+  {
+    "group": "balance (descriptive)",
+    "check": "randomization balance of profile value 'fomo_residual' (SMD B-A)",
+    "expected": "reported; chance imbalance expected, |SMD| > 0.25 flagged in text",
+    "observed": "+0.057",
+    "status": "PASS"
+  },
+  {
+    "group": "balance (descriptive)",
+    "check": "randomization balance of profile value 'urge_residual' (SMD B-A)",
+    "expected": "reported; chance imbalance expected, |SMD| > 0.25 flagged in text",
+    "observed": "+0.241",
+    "status": "PASS"
+  },
+  {
+    "group": "balance (descriptive)",
+    "check": "randomization balance of profile value 'deadline_belief' (SMD B-A)",
+    "expected": "reported; chance imbalance expected, |SMD| > 0.25 flagged in text",
+    "observed": "+0.158",
+    "status": "PASS"
+  },
+  {
+    "group": "assignment",
+    "check": "complete-response mode: observed == pre-mask",
+    "expected": "identical",
+    "observed": "True",
+    "status": "PASS"
+  },
+  {
+    "group": "provenance",
+    "check": "output files match manifest SHA-256",
+    "expected": "all match",
+    "observed": "True",
+    "status": "PASS"
+  },
+  {
+    "group": "provenance",
+    "check": "source files match manifest SHA-256",
+    "expected": "all match",
+    "observed": "True",
+    "status": "PASS"
+  },
+  {
+    "group": "provenance",
+    "check": "predeclaration committed before generation",
+    "expected": "commit exists",
+    "observed": "c1b5df6004e0",
+    "status": "PASS"
+  },
+  {
+    "group": "preservation",
+    "check": "historical 51 CSV byte-identical to commit 0d265be",
+    "expected": "identical",
+    "observed": "True",
+    "status": "PASS"
+  },
+  {
+    "group": "preservation",
+    "check": "all prior research folders (01-13, README) unmodified",
+    "expected": "no changes",
+    "observed": "no changes",
+    "status": "PASS"
+  },
+  {
+    "group": "statistics",
+    "check": "IBU Welch diff/CI/p/Hedges g vs scipy",
+    "expected": "max abs error < 1e-9",
+    "observed": "4.93e-14",
+    "status": "PASS"
+  },
+  {
+    "group": "statistics",
+    "check": "IBU alpha arm A vs independent",
+    "expected": "0.732172",
+    "observed": "0.732172",
+    "status": "PASS"
+  },
+  {
+    "group": "statistics",
+    "check": "IBU alpha arm B vs independent",
+    "expected": "0.701915",
+    "observed": "0.701915",
+    "status": "PASS"
+  },
+  {
+    "group": "statistics",
+    "check": "FOMO Welch diff/CI/p/Hedges g vs scipy",
+    "expected": "max abs error < 1e-9",
+    "observed": "4.70e-14",
+    "status": "PASS"
+  },
+  {
+    "group": "statistics",
+    "check": "FOMO alpha arm A vs independent",
+    "expected": "0.829611",
+    "observed": "0.829611",
+    "status": "PASS"
+  },
+  {
+    "group": "statistics",
+    "check": "FOMO alpha arm B vs independent",
+    "expected": "0.808639",
+    "observed": "0.808639",
+    "status": "PASS"
+  },
+  {
+    "group": "statistics",
+    "check": "H3 a*b vs OLS (IBU ~ Z + FOMO)",
+    "expected": "abs error < 1e-9",
+    "observed": "5.55e-17",
+    "status": "PASS"
+  },
+  {
+    "group": "statistics",
+    "check": "complete-block scoring (all constructs, all rows)",
+    "expected": "means of items",
+    "observed": "True",
+    "status": "PASS"
+  },
+  {
+    "group": "calibration",
+    "check": "null false-positive rate, IBU (2,000 seeds)",
+    "expected": "0.05 +/- 0.013 (99%)",
+    "observed": "0.0435",
+    "status": "PASS"
+  },
+  {
+    "group": "calibration",
+    "check": "null false-positive rate, FOMO (2,000 seeds)",
+    "expected": "0.05 +/- 0.013 (99%)",
+    "observed": "0.0470",
+    "status": "PASS"
+  },
+  {
+    "group": "calibration",
+    "check": "null false-positive rate, CR (2,000 seeds)",
+    "expected": "0.05 +/- 0.013 (99%)",
+    "observed": "0.0595",
+    "status": "PASS"
+  },
+  {
+    "group": "reproducibility",
+    "check": "independent rerun byte-identical (CSV + JSON incl. manifest)",
+    "expected": "11 files",
+    "observed": "11 identical",
+    "status": "PASS"
+  }
+]
