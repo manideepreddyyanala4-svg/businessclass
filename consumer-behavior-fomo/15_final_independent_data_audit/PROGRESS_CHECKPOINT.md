@@ -14,3 +14,17 @@ Audit date: 16 Dec 2026. Branch: `claude/beautiful-thompson-u8kqcs`.
 ## Next
 
 Independent statistics; record-level audit; generator audit; predeclared historical completion; Excel deliverables; reports.
+
+## Update (statistics, audit, completion, sensitivity done)
+
+7. **Independent generator check.** NumPy re-implementation of the documented equations regenerates all 8,400 cells (4 scenarios) from stored draws; traces match to 9e-16.
+8. **Independent statistics.** 1,578 reported quantities verified, 0 differences (`outputs/verification_table.csv`). statsmodels agrees. Frozen bootstrap CI replayed exactly; independent PCG64 bootstrap CI [−0.327, 0.073].
+9. **Reporting errors in `14/results.md`:** (E1) "significant negative urge contrast" (distrust urge p = .135); (E2) "FOMO and CR are more negative than expected rating-scale values" (CR −0.430 is less negative than −0.571); (E3) CR alpha ".754 / .771" should be ".753 / .767". Also: validation claimed alpha agreement but never checked CR alpha.
+10. **Record audit.** Workbook = CSV for all cells; scores rounded to 4 dp in workbook; no duplicates; no straight-liners; assignment random (runs p = .41; Hotelling p = .39). Predictive check: 1 of 39 statistics outside the generator's central 95%.
+11. **Simulation claims.** Replication summary reproduced exactly; 120 replicate contrasts regenerated; independent null calibration 4.75% / 5.05% / 5.05%; H3 teaching artifact reproduced.
+12. **Historical completion (predeclared, commit e901d2d before running).** 20 donor + 20 arm-only completions; ledger 520 rows; FOMO p < .05 in 17/20 donor completions (display copy m = 1: p = .059); CR significant in all; IBU null in all; H3 CI excludes 0 in 19/20.
+13. **Sensitivity S1–S4.** IBU null and FOMO n.s. throughout; CR p = .035 / .083 (S1) / .042 (S2) / .035 (S3) / .009 (S4).
+
+## Next
+
+Excel deliverables, figures, reports, handover, hashes.
