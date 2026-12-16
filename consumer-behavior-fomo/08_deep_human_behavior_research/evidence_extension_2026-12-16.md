@@ -1,0 +1,28 @@
+# Evidence extension — 2026-12-16
+Scope: preliminary source re-audit and new leads for the existing FOMO classroom simulation, not new participant data. Preserve all previous evidence and 51 synthetic records. This is not an exhaustive systematic review.
+
+## Existing evidence reopened
+See ../02_literature/verified_papers.md, academic_evidence_matrix.md, verified_psychological_findings.md, questionnaire_item_psychology.md, evidence_limitations.md, youtube_evidence.md, ../03_consumer_psychology/human_behavior_evidence.md and ../01_project_context/established_decisions.md. These cover scarcity, persuasion knowledge, regret, impulsivity, product relevance, comprehension and uncertainty. A: 09:00→05:00; B: 01:00→05:00; four elapsed minutes, same offer/current timer. B bundles initial urgency and apparent deadline discrepancy; actual expiration, reset and retailer intent are not observed. H2 urge primary; H1 FOMO secondary; H3 exploratory. Keep comprehension post-outcome and complete-block scoring.
+
+## Primary evidence and additional leads
+| Source | Access and design | Reported findings | Transfer limit |
+|---|---|---|---|
+| Tiemessen et al. (2023), [paper](https://gunesacar.net/assets/CHI-EA-23-Time-is-Ticking-Deceptive-Countdown-Timers.pdf), DOI 10.1145/3544549.3585735 | Original methods/results and PDF page 5 inspected. N=245 analyzed, EU Prolific; control 75, discount 91, discount+timer 79. | Target chair choice 13/75, 51/91, 36/79. Discount and timer conditions each differed from control; timer vs discount inconclusive. FOMO among target choosers only: means 2.69, 3.86, 4.44; SD 1.40, 1.68, 1.73; omnibus p=.007; timer vs control p=.005. Self-reported timer influence: 93 yes, 38 sometimes, 108 no, 6 unusable. Four described intentional avoidance. | Product choice-selected FOMO subset; different contrast, product and population; no transferable response probabilities. |
+| Unintended consumption (2023), [DOI](https://doi.org/10.1016/j.clrc.2023.100145) | Publisher search extract, methods/Table 1; N=195 Singapore adult volunteers, hypothetical printer choices. Direct opening failed. | Target product selected with timer 56.70% vs control 22.45%; chi-square 23.94, p<.01 as reported. Limited-time message more effective than other tested cues. | Not actual transactions or fixed current timer-history comparison. |
+| Fear and Joy of Missing Out in Marketing (2025), [DOI](https://doi.org/10.1111/ijcs.70140) | Publisher indexed excerpts only, direct opening failed. 1,372 Facebook posts and 20 interviews. | Interview accounts suggest recognized manipulation and purchase motivation can coexist; one mentions resetting timers. | Qualitative possibility, not prevalence or rating calibration. |
+| Brochado & Shynkarenko, Breaking the clock (2026 issue), [DOI](https://doi.org/10.1108/YC-01-2025-2379) | Publisher abstract inspected; Gen Z online survey across four product/service categories. N and coefficients not verified. | Product relevance and interest mattered more than time limit in reported findings. | Different products; survey not direct timer-history manipulation. |
+| Running out of time(rs), [DOI](https://doi.org/10.1080/0144929X.2023.2242966), [institutional record](https://orbilu.uni.lu/handle/10993/57077) | Indexed abstract N=202; online shopping task with scarcity cues. Full text not inspected in this pass. | Scarcity cues associated with reduced perceived vendor benevolence. | Verify precise group contrasts, measures and task details before extraction. |
+| Schilling & Sergeeva (2026), [DOI](https://doi.org/10.1080/10447318.2026.2662520) | Indexed original-paper excerpts; also in prior matrix. | Limited-time cue decreased stated purchase intention; static display may matter. | No fixed-endpoint history manipulation. |
+| Stevens et al. (2026), [DOI](https://doi.org/10.1002/mar.70232) | Indexed original-paper extracts; direct open failed. | Temporal/social cues may reduce information credibility and prompt search elsewhere. Study 4 compares cart-hold cue against control. | Prior work already covers this; obtain full study-level Ns and tables if accessible. |
+
+## Public video evidence (metadata only)
+- [CNA Deep Dive](https://www.youtube.com/watch?v=HNW93_ixJLA): expert discussion on urgency, dark patterns and shopping judgment. Already archived in youtube_evidence.md.
+- [CBC Marketplace](https://www.youtube.com/watch?v=7JWlGOGmYHw): consumer reporting on pressure tactics. Already archived.
+- No spoken transcripts or comment samples newly verified. Do not invent timestamps, quotes, experiences, or reaction frequencies. Distinguish reporting, demonstrations, anecdotes, and empirical data.
+
+## Remaining work
+1. Retrieve full original articles, appendices, available public data/code and questionnaire instruments for highest-relevance papers; log inaccessible sources.
+2. Resolve design/sample and effect-estimate gaps in the prior evidence matrix; include null, positive and negative results.
+3. Map measured findings to each exact questionnaire item and note alternative interpretations, especially the different meanings of worry, anxiety, credibility and hypothetical checkout.
+4. Extract anonymized qualitative themes from genuine sources; not invented testimony. Do not use public comments as a representative sample.
+5. Treat hypothetical consumer pathways as competing scenario assumptions, not verified personal traits. No nationality-based psychological rules, no human-response imitation claims, no targeted p-values, no synthetic data in live forms. A future offline simulator should have archived executable code, seeds, parameters, assumptions and separate datasets; validation against independently collected humans is not established.
