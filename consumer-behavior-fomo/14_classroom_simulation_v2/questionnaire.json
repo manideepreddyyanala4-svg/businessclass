@@ -1,0 +1,320 @@
+{
+  "version": "published-2026-12-02-archive",
+  "ratings": {
+    "choices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "anchors": {
+      "1": "Strongly disagree",
+      "7": "Strongly agree"
+    },
+    "key": "positive"
+  },
+  "missing_csv": "",
+  "pages": [
+    {
+      "section": "Consent, eligibility, background and gate",
+      "ids": [
+        "CONSENT",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "AGE",
+        "GENDER",
+        "RESIDENCE",
+        "ORIGIN",
+        "EDUCATION",
+        "PURCHASE_FREQUENCY",
+        "CODE",
+        "GATE"
+      ]
+    },
+    {
+      "section": "Fictional unplanned browse, display and immediate outcomes",
+      "ids": [
+        "FOMO1",
+        "FOMO2",
+        "FOMO3",
+        "FOMO4",
+        "IBU1",
+        "IBU2",
+        "IBU3"
+      ]
+    },
+    {
+      "section": "Hypothetical choice and credibility",
+      "ids": [
+        "CHECKOUT",
+        "CR1",
+        "CR2",
+        "CR3",
+        "CR4"
+      ]
+    },
+    {
+      "section": "Prompted timer interpretation and recall",
+      "ids": [
+        "MC1",
+        "MC2"
+      ]
+    }
+  ],
+  "items": {
+    "CONSENT": {
+      "label": "I agree to participate voluntarily.",
+      "required": true,
+      "type": "choice",
+      "choices": [
+        "Yes"
+      ]
+    },
+    "E1": {
+      "label": "Are you currently enrolled at a university?",
+      "required": true,
+      "type": "choice",
+      "choices": [
+        "Yes",
+        "No"
+      ]
+    },
+    "E2": {
+      "label": "Are you 18 or older?",
+      "required": true,
+      "type": "choice",
+      "choices": [
+        "Yes",
+        "No"
+      ]
+    },
+    "E3": {
+      "label": "Can you comfortably understand written English?",
+      "required": true,
+      "type": "choice",
+      "choices": [
+        "Yes",
+        "No"
+      ]
+    },
+    "E4": {
+      "label": "Have you made at least one online purchase in the last three months?",
+      "required": true,
+      "type": "choice",
+      "choices": [
+        "Yes",
+        "No"
+      ]
+    },
+    "AGE": {
+      "label": "What is your age in completed years?",
+      "required": false,
+      "type": "text"
+    },
+    "GENDER": {
+      "label": "What is your gender?",
+      "required": false,
+      "type": "choice",
+      "choices": [
+        "Woman",
+        "Man",
+        "Nonbinary/another identity",
+        "Prefer not to say"
+      ]
+    },
+    "RESIDENCE": {
+      "label": "What is your country of current residence?",
+      "required": false,
+      "type": "text"
+    },
+    "ORIGIN": {
+      "label": "What is your nationality or country of origin?",
+      "required": false,
+      "type": "text"
+    },
+    "EDUCATION": {
+      "label": "What is your current university education level?",
+      "required": false,
+      "type": "choice",
+      "choices": [
+        "Undergraduate",
+        "Master’s",
+        "Doctoral",
+        "Other university program",
+        "Prefer not to say"
+      ]
+    },
+    "PURCHASE_FREQUENCY": {
+      "label": "How many online purchases have you made in the last three months?",
+      "required": false,
+      "type": "choice",
+      "choices": [
+        "1",
+        "2–3",
+        "4–6",
+        "7–10",
+        "11 or more",
+        "Prefer not to say"
+      ]
+    },
+    "CODE": {
+      "label": "Study participation code — please do not change this prefilled value",
+      "required": true,
+      "type": "text"
+    },
+    "GATE": {
+      "label": "I confirm that I agree to participate and meet ALL four eligibility requirements.",
+      "required": true,
+      "type": "choice",
+      "choices": [
+        "Yes — continue to the shopping questions",
+        "No — end the questionnaire here"
+      ]
+    },
+    "FOMO1": {
+      "label": "I worry I might miss this discount if I do not act soon.",
+      "required": false,
+      "type": "rating"
+    },
+    "FOMO2": {
+      "label": "I feel uneasy about possibly missing this deal.",
+      "required": false,
+      "type": "rating"
+    },
+    "FOMO3": {
+      "label": "I am concerned that waiting could mean losing this offer.",
+      "required": false,
+      "type": "rating"
+    },
+    "FOMO4": {
+      "label": "I feel anxious that I might miss the chance to get this deal.",
+      "required": false,
+      "type": "rating"
+    },
+    "IBU1": {
+      "label": "Seeing this offer gives me a sudden urge to buy these earbuds.",
+      "required": false,
+      "type": "rating"
+    },
+    "IBU2": {
+      "label": "I feel tempted to buy these earbuds even though I had not planned to buy them.",
+      "required": false,
+      "type": "rating"
+    },
+    "IBU3": {
+      "label": "I feel an immediate, unplanned desire to purchase these earbuds.",
+      "required": false,
+      "type": "rating"
+    },
+    "CHECKOUT": {
+      "label": "If this were a simulated shopping session, what would you do next?",
+      "required": false,
+      "type": "choice",
+      "choices": [
+        "Continue to simulated checkout",
+        "Leave the offer"
+      ]
+    },
+    "CR1": {
+      "label": "The information about this offer’s deadline seems realistic.",
+      "required": false,
+      "type": "rating"
+    },
+    "CR2": {
+      "label": "The information about this offer’s deadline seems truthful.",
+      "required": false,
+      "type": "rating"
+    },
+    "CR3": {
+      "label": "The information about this offer’s deadline seems trustworthy.",
+      "required": false,
+      "type": "rating"
+    },
+    "CR4": {
+      "label": "The information about this offer’s deadline seems believable.",
+      "required": false,
+      "type": "rating"
+    },
+    "MC1": {
+      "label": "Comparing the two visits, the countdown timer:",
+      "required": false,
+      "type": "choice",
+      "choices": [
+        "Continued counting down in line with elapsed time",
+        "Appeared to restart / show more time than expected",
+        "Cannot tell"
+      ]
+    },
+    "MC2": {
+      "label": "At the current visit, how much time remained on the offer?",
+      "required": false,
+      "type": "choice",
+      "choices": [
+        "01:00",
+        "05:00",
+        "09:00",
+        "Cannot remember"
+      ]
+    }
+  },
+  "constructs": {
+    "FOMO": [
+      "FOMO1",
+      "FOMO2",
+      "FOMO3",
+      "FOMO4"
+    ],
+    "IBU": [
+      "IBU1",
+      "IBU2",
+      "IBU3"
+    ],
+    "CR": [
+      "CR1",
+      "CR2",
+      "CR3",
+      "CR4"
+    ]
+  },
+  "checks": {
+    "MC1": {
+      "A": "Continued counting down in line with elapsed time",
+      "B": "Appeared to restart / show more time than expected"
+    },
+    "MC2": {
+      "A": "05:00",
+      "B": "05:00"
+    }
+  },
+  "display": {
+    "product": "Brand A wireless earbuds",
+    "specifications": [
+      "Bluetooth connection",
+      "USB-C charging",
+      "Up to six hours of playback"
+    ],
+    "currency": "NTD",
+    "original_price": 999,
+    "offer_price": 699,
+    "clock": [
+      "14:00",
+      "14:04"
+    ],
+    "elapsed_minutes": 4,
+    "countdown": {
+      "A": [
+        "09:00",
+        "05:00"
+      ],
+      "B": [
+        "01:00",
+        "05:00"
+      ]
+    }
+  }
+}
