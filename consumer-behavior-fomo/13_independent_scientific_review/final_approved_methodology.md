@@ -1,5 +1,7 @@
 # Recommended method for an explicitly synthetic classroom exercise
 
+> **Superseded** by [recommended_final_methodology.md](recommended_final_methodology.md) (second independent review, 16 Dec 2026). Retained unchanged below for provenance.
+
 **Reviewer's decision.** Retain the ordinal scenario engine and the frozen analysis plan. Approve design work for a transparent offline exercise. Hold the 150-row production run until its version, provenance and sensitivity controls below are implemented and checked. “Approved” in this filename records this technical recommendation; no instructor or ethics approval is inferred.
 
 | Decision | Method for the later implementation | Rationale |

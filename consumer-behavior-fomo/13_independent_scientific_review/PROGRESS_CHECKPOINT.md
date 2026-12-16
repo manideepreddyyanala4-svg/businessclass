@@ -15,8 +15,15 @@ Purpose: let any later model resume without repeating verified work. Update at e
 | Simulator reproducibility | 14/14 tests pass; batch rerun on Python 3.13.18 + mpmath 1.3.0 gives byte-identical CSV/JSON/TXT outputs; manifest differs only in recorded Python version. | Run in scratch copy, not in repo |
 | New code findings | (1) Seed nesting: a 75/arm run with seed 121605 reproduces the archived 25/arm example as its first 25 rows per arm; arm A rows identical across scenarios. (2) FOMO-only shift with zero IBU effect (n=20,000/arm): frozen H3 gives indirect −0.299 and direct +0.305. (3) Earlier-urgency multiplier (0.5+p_notice) correlates 0.99 with attention. (4) Null scenario latent-implied observed corr(FOMO,IBU)=.46, corr(FOMO,CR)=.26. | scratch Monte Carlo |
 
-## Stage 2 — targeted literature on overlooked mechanisms (in progress)
+## Stage 2 — targeted literature on overlooked mechanisms (complete)
 Candidates absent from folders 01–13: dynamic scarcity (Worchel et al. 1975; Lynn 1991), deal restrictions as value signal (Inman et al. 1997), strategic waiting / commitment (Coase; Su; Cachon & Swinney), inaction inertia (Tykocinski et al. 1995), accessibility model of emotional self-report (Robinson & Clore 2002), hot–cold empathy gap, hypothetical bias (Murphy et al. 2005), intentions→sales (Morwitz et al. 2007), left-digit pricing, smart-shopper feelings (Schindler 1998), East Asian midpoint responding (Chen, Lee & Stevenson 1995), LLM-simulation validity (Argyle 2023; Gui & Toubia 2023; Hewitt et al. 2024), impulse-buying meta-analyses (Beatty & Ferrell 1998; Amos et al. 2014).
 
-## Remaining
-Stage 3 write knowledge base and audit files; Stage 4 verify, commit, push.
+Verified sources are in `source_index.csv` (24 added by Claude). Corrections made during verification: Chen et al. 1995 studied high-school students and found small effects that did not change mean comparisons; the van Putten DOI was corrected; DOIs for Tykocinski 1995, Robinson & Clore 2001 and Schindler 1998 were not confirmed and are cited without links; Amos et al. 2014 effect sizes were not verified.
+
+## Stage 3 — writing (complete)
+New: `README.md`, `recommended_final_methodology.md`, `source_index.csv`, `remaining_unknowns.md`, `human_behavior_knowledge_base/consumer_perception_and_attention.md`. Rewritten with Astra's text retained: `codex_implementation_instructions.md` (Part B verbatim). Addenda appended to all other Astra files. `final_approved_methodology.md` marked superseded.
+
+## Stage 4 — verification and commit (see git log)
+
+## If resuming
+Nothing in folders 01–12 was modified. The next step belongs to the user: authorise V2 implementation (folder 14) per `codex_implementation_instructions.md`, or present the existing legacy analysis on 17 Dec.

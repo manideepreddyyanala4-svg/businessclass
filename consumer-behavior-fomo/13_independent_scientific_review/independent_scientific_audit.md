@@ -32,3 +32,15 @@ Baseline reviewed: simulator commit `0d265beb7889fc3e37b1cc7c7f403a75be648943`; 
 | Can a completed working copy be justified? | [Missing-value strategy](missing_value_strategy.md) |
 | What would establish human validity? | [Empirical validation requirements](empirical_validation_requirements.md) |
 | Which approach should Codex implement later? | [Recommended methodology](final_approved_methodology.md) and [implementation requirements](codex_implementation_instructions.md) |
+
+## Second independent review (Claude Code, 16 Dec 2026)
+
+**Overall decision.** Agree with Astra's core conclusions, with five corrections or strengthenings:
+
+1. **Verification depth.** Astra *inspected* code and reported binary hash checks. This review **executed** the code (14/14 tests; byte-identical outputs on Python 3.13.18) and independently recomputed every legacy statistic. Binary originals are absent from this environment, so their hashes remain *reported*, not re-verified.
+2. **The treatment bundles six components, not two** ([perception file](human_behavior_knowledge_base/consumer_perception_and_attention.md)). Four predict lower B outcomes without distrust, and A is an active scarcity history. Results language must never claim deception detection, and a future human study needs a no-history control.
+3. **The historical 51 are a QA fixture with planted patterns** (straight-liners, careless-responder key, A-only FOMO blanks, p = .023). This hardens the recommendation against pooling.
+4. **Concrete code defects:** seed nesting (a new 75/75 with the default seed contains the published example rows); H3 bias quantified (indirect −0.30 / direct +0.31 with zero true effect); earlier-urgency gating has an evidence-contested direction.
+5. **Interpretive asymmetry:** the primary endpoint (IBU) is plausibly the construct most attenuated by a hypothetical vignette; CR the least. MC1 accuracy is not comparable between arms.
+
+**Readiness:** see [recommended_final_methodology.md §8](recommended_final_methodology.md). Present the verified legacy analysis with disclosure: **ready**. Implement V2 changes: **ready**. Generate the 150-row file: **conditional** on V2 acceptance tests and predeclaration. Human claims: **not supported**.
