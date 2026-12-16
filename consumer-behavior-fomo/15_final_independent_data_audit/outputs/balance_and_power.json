@@ -1,0 +1,50 @@
+{
+  "smd_B_minus_A": {
+    "attention": -0.2714063159780003,
+    "product_appeal": -0.07213343774286333,
+    "spending_room": -0.04654078186930534,
+    "agreement_style": -0.21303293946265733,
+    "fomo_residual": 0.05699554663346502,
+    "urge_residual": 0.24099602394462485,
+    "deadline_belief": 0.15759756810062706,
+    "deal_appeal": -0.1359807325522428
+  },
+  "welch_p": {
+    "attention": 0.09863882419324826,
+    "product_appeal": 0.659431896351987,
+    "spending_room": 0.7760606370865915,
+    "agreement_style": 0.1940826103003476,
+    "fomo_residual": 0.7275686929733928,
+    "urge_residual": 0.1421314270087953,
+    "deadline_belief": 0.33608650140875607,
+    "deal_appeal": 0.40635087706629247
+  },
+  "hotelling_T2_active7": {
+    "T2": 7.758795273150651,
+    "F": 1.0634642169762476,
+    "df1": 7,
+    "df2": 142,
+    "p": 0.3901967440463093
+  },
+  "ks_standard_normal_p": {
+    "attention": 0.02588103779133666,
+    "product_appeal": 0.39467309913335646,
+    "spending_room": 0.7607029578851444,
+    "agreement_style": 0.42202612974729925,
+    "fomo_residual": 0.372010301649923,
+    "urge_residual": 0.6455171591960682,
+    "deadline_belief": 0.47679438981425415,
+    "deal_appeal": 0.4342702085201561
+  },
+  "ks_uniform_p": {
+    "notice_u": 0.21896145924576393,
+    "choice_u": 0.808505335501982
+  },
+  "power_80pct_min_abs_d": {
+    "75_vs_75": 0.4604918180349133,
+    "50_vs_50": 0.5658822437555816,
+    "26_vs_25": 0.800555521545506,
+    "25_vs_25": 0.8087077789222111,
+    "20_vs_25 (historical FOMO complete case)": 0.8598374279273855
+  }
+}
