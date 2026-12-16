@@ -22,3 +22,19 @@ Search was targeted to gaps after consulting folders 02, 08 and 11. New evidence
 5. **Action.** Validating actual transactions requires a separate consequential action measure with plausible alternatives and actual stakes. Scoring the word “checkout” in a questionnaire cannot establish conversion. Likewise no predictive agreement licenses a statement about a particular individual's private thoughts.
 
 **Current verdict.** External evidence can challenge a universal psychological story and validate interpretations of source-study measures. No independently verified, comparable human dataset was found that can calibrate and hold out the target experiment. The existence of such a dataset elsewhere remains open.
+
+## Addendum: second independent review (Claude Code, 16 Dec 2026)
+
+**Fresh check.** A targeted search on 16 Dec 2026 for 2025–2026 human experiments or open data on *resetting or inconsistent* timers found none beyond the sources already registered (Tiemessen thesis/CHI EA; the Mathur et al. 2019 crawl, whose definition of a deceptive timer, "expired but offer still valid", matches arm B's depiction). **The limitation stands: human-response accuracy of any simulation of this instrument cannot currently be established.**
+
+### Evidence on LLM-based simulation (relevant to the historical 51 and to future proposals)
+
+| Study | Finding | Implication here |
+|---|---|---|
+| Argyle et al. 2023, *Political Analysis* ("Out of One, Many") | Conditioned GPT-3 "silicon samples" reproduced some subgroup distributions of US political attitudes ("algorithmic fidelity"). | Fidelity was shown for well-documented populations and topics. There is no corpus about responses to this fictional timer history. |
+| Hewitt, Ashokkumar, Ghezae & Willer (working paper, 2024/25) | GPT-4-simulated responses correlated r = 0.85 with 476 actual effects from 70 preregistered US survey experiments, comparable to expert forecasters, but **systematically overestimated effect sizes**. | LLMs may help forecast the *direction* of a contrast, as a hypothesis. Their effect *sizes* should be expected to be inflated. |
+| Bisbee et al. 2024 (folder 11) | Means could match surveys while variance and regression relationships were distorted. | Row-level synthetic data from LLMs are unsuitable for correlational analyses such as H3. |
+| Gui & Toubia (arXiv 2312.15524, v3 2025) | Varying a treatment in a prompt can shift unstated covariates, giving confounded "effects" (e.g., implausibly flat demand curves). Revealing the design reduces this but causes "focalism". | The generator of the 51 is unrecoverable, so whether its A/B difference reflects the timer or prompt-inferred covariates cannot be known. |
+| Robinson & Clore 2001 versus Van Boven & Loewenstein 2003 | Imagined and real appraisals converge; drive states are mis-predicted from a cold state. | The vignette itself, independent of any AI, limits how well even *real* respondents report urges. |
+
+**Hierarchy of admissible evidence for any future parameter:** (1) the same instrument with independent humans; (2) the same contrast with a different instrument; (3) related experiments as direction-only constraints; (4) theory as a scenario rationale; (5) LLM forecasts as hypotheses only. Levels 3–5 may justify *including* a scenario, never its *numeric size*.

@@ -37,3 +37,12 @@ The [machine-readable published specification](../../12_reproducible_simulation/
 | 4 · MC2 | Current time remaining is selected from 01:00, 05:00, 09:00 or cannot remember. | 05:00 in both. An earlier number may be recognized but assigned to the wrong visit. Neither correct recall nor an error establishes deception awareness. |
 
 All 14 post-display items are optional. Record denominators per item and per complete construct. Ratings in the middle need no private-story label. Preserve low, middle and high endorsements, explicit uncertainty and omission distinctly. Each post-outcome check remains descriptive. Never select cases by passing it for the primary contrast.
+
+## Addendum: second independent review (Claude Code, 16 Dec 2026)
+
+| Issue | Evidence | Consequence for this instrument |
+|---|---|---|
+| **Present-tense feeling items about an imagined episode** | Accessibility model of emotional self-report (Robinson & Clore 2002). Counter-evidence: imagined and real reports converged for emotional slides (Robinson & Clore 2001). Details are in [emotions addendum](consumer_emotions_and_judgments.md). | IBU is the construct most dependent on a felt, visceral state and so plausibly the most attenuated. CR, a belief, is the least affected. Interpret a small H2 contrast with that in mind. |
+| **CR is asked *after* the checkout choice** | Classic free-choice studies report that choosing shifts later evaluations (Brehm 1956). Chen & Risen ([2010](https://doi.org/10.1037/a0020217)) showed the classic paradigm overstates this through a selection artifact. Choice-induced change is debated. | A CR–CHECKOUT association may partly reflect post-choice justification ("I left, so the deadline was not credible") rather than CR causing the choice. The simulator encodes only CR → choice. Treat their association as non-directional. |
+| **MC1 options are asymmetric in difficulty** | Display analysis in [perception file](consumer_perception_and_attention.md) §2. | MC1 accuracy is not a comparable "attention check" across arms. |
+| **"Brand A" and a static two-panel image signal an exercise** | Demand-effects evidence (Mummolo & Peterson; already above) suggests limited alignment with researcher intent. | Some respondents may answer as analysts of a vignette ("is this timer fake?") rather than as shoppers. This favours CR differences over IBU differences. The direction is speculative. |

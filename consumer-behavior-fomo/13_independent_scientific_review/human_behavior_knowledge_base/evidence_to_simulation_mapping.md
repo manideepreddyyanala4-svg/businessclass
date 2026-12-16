@@ -17,3 +17,14 @@ Use this table with the [code audit](../simulator_methodology_review.md). **Obse
 **A practical non-identification test.** Use analytic checks before creating data. In arm B, a positive effect of the earlier number and an offsetting negative effect among people who compare the panels can yield the same mean as zero effects throughout. Separately, a common tendency to agree can yield a positive FOMO–IBU association with no causal path between them. Two different mechanisms matching a statistic are enough to show that the statistic cannot select one. More realistic-looking simulated rows cannot resolve that ambiguity.
 
 **Evidence reuse.** The [25-entry source matrix](../../11_extended_evidence_audit/academic_paper_evidence_matrix.csv) gives design and transfer limits. The [32-result register](../../11_extended_evidence_audit/published_statistical_results.csv) distinguishes published and recalculated quantities. Use the [psychology evidence](human_thinking_mechanisms.md) for specific source links, and the [validation review](../empirical_validation_requirements.md) for data-access status. Do not multiply a source effect by a guessed conversion factor to obtain a simulator parameter.
+
+## Addendum: second independent review (Claude Code, 16 Dec 2026)
+
+| Mechanism added | Evidence class | Minimal simulator representation (no new latent trait) | Unidentified quantity |
+|---|---|---|---|
+| C2 / C6: direction-of-change and contrast for 05:00 | Old lab analogy plus theory | A B-arm shift on FOMO (± IBU) that applies to **every** B record regardless of noticing ("gate = all") | Sign and size; whether it requires conscious comparison |
+| C4: lapsed deadline implies cheap waiting | Formal theory only | Shift on FOMO (strongest on FOMO3 via an optional item-specific offset) and CR, **gated on notice** | Whether a single observation updates beliefs |
+| C1 heuristic urgency is stronger for shallow processors | Inman et al. (NFC moderation) | Gate the earlier-urgency shift by **(1 − p_notice)** as an alternative to the current (0.5 + p_notice) | Direction of the attention gradient |
+| Transaction versus acquisition utility | Theory plus vignette evidence | Split `valuation` into a deal component (FOMO only) and a product component (IBU, checkout) as a sensitivity switch; the baseline stays unchanged | Their correlation |
+| Post-choice justification on CR | Contested | **Do not encode.** Report CR–CHECKOUT association as non-directional | Existence |
+| Vignette attenuation of IBU | Reasoned hypothesis | Not a parameter. An interpretive caveat in every report | Size |

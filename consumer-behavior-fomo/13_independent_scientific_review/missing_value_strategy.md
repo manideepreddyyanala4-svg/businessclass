@@ -32,3 +32,27 @@ Worked check: A has 104 FOMO item slots, six blank and a known-item sum of 374. 
 **If a fully populated artifact is later required:** restrict to the 13 blank cells of the 14 post-display fields. For ordinal items, assemble donors with that item observed, initially matching arm and similar other answered items in the same block. For MC2, match arm and, when support permits, MC1 category; use a categorical draw from observed legal options, not an assumed correct-answer rule. Predeclare how ties are handled and relax block-distance or MC1 matching before pooling arms. Mark loss of support; if pooling, interpret as a stronger exchangeability assumption and inspect sensitivity. Compare with unconditional arm-only donors. With few donors, use the bounds or explicitly designated stress completions instead of presenting the donor distribution as precise. Never manufacture administrative data.
 
 Freeze a list of completion seeds in advance and retain all copies. For a single display sheet, preselect the first seed and label it illustrative. Keep the originals read-only. For each replacement record original file hash, synthetic ID, arm, item, original blank mask, method/version, replicate, seed, donor or pool rule, selected category and fallback. Assert byte-equivalent original nonblank values and immutable sources. Report raw counts alongside completed contrasts and the spread across completion assumptions. Never pool rows from different completions as extra independent observations. Multiple-imputation comparisons, if used for inference within a declared model, must propagate between-imputation uncertainty. [Sterne et al.](https://doi.org/10.1136/bmj.b2393) · [White et al.](https://doi.org/10.1002/sim.4067)
+
+## Addendum: second independent review (Claude Code, 16 Dec 2026)
+
+**Agreement.** The bounds above are independently reproduced (FOMO B−A full-record range −0.8600 to −0.5138; IBU −0.1118 to −0.0349; CR −1.1196 to −0.8842). Astra's policy is endorsed: keep blanks in the primary analysis; make completions only in a labelled derivative; use multiple donor completions; keep a ledger; never fill MC2 with the correct answer.
+
+**Two specifics Astra did not note**
+
+1. **A blank inside a planted straight-liner.** HIST-V2-A-0024 is all-4 with FOMO1 blank. A donor drawn from other A records will usually *break* the straight-line pattern; a "pattern-consistent" 4 *preserves* a planted careless response. Each choice encodes an assumption about why the fixture was built. Record this cell's completion distribution separately in the ledger.
+2. **Asymmetric scope.** 10 of the 13 blanks are in A, including all six FOMO blanks. Any completion therefore moves A more than B. A FOMO contrast in a completed copy is sensitive to the completion rule by construction. Report it next to the legal bounds every time.
+
+### Concrete algorithm for a fully populated *working copy* (later, if authorised)
+
+1. Verify the source CSV SHA-256 against the projection committed at `0d265be`. Abort on mismatch.
+2. Mask = exactly the 13 blank cells of the 14 post-display fields. Assert that count.
+3. **Ratings:** donor pool = same arm, records with that item observed. Rank donors by L1 distance on the *other* observed items of the same block, take the nearest k = 5, and draw one uniformly with RNG `derived_seed(base, "completion", m, synthetic_id, item)`. If fewer than 3 donors exist, fall back to same-arm unconditional donors and log `fallback = "arm_only"`.
+4. **MC2:** donors = same arm with the same MC1 category; fall back to same arm. Draw from observed legal options, including "Cannot remember".
+5. Produce M = 20 completions from a predeclared seed list. **Display copy = completion m = 1, chosen before any result is computed.**
+6. Report, for every outcome: the original complete-block result, the legal bounds, and the min / median / max of B−A across the 20 completions. Do not pool completions into extra rows. Do not run inferential multiple-imputation pooling on fixture data unless it is labelled as a demonstration.
+7. Ledger columns: `source_sha256, synthetic_id, arm, item, original_value(blank), method, version, m, seed, donor_id, donor_pool_size, fallback, imputed_value`.
+8. Assert byte equality of all 701 non-blank cells against the source.
+
+### New records
+
+For new generated rows, "zero blanks" is a configuration choice (`missing.item_logit = −∞`, `late_page_probability = 0`). Name it `complete_response_mode` in the manifest and in every table caption: *"Missingness switched off by assumption; real respondents may skip optional items."* It is **not** imputation and needs no ledger.

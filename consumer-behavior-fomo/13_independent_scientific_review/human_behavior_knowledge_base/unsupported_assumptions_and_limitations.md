@@ -14,3 +14,14 @@
 | Complete synthetic records represent what every original blank meant. | Completion replaces an unknown value using a convention and can alter distributions. Original synthetic generation and missingness rules are unrecovered. | Keep the blank mask and all original values. Use bounds and explicitly labeled alternative completions if the lesson requires them. |
 
 The evidence search was targeted to unresolved design choices. Reviews, abstracts, qualitative accounts, behavioral experiments, public website observations and code-inspection results have different evidentiary roles. An archive that could not be read is an access limitation, and absence in the reviewed sources is not proof that evidence cannot exist. The source register includes bibliographic leads and methodological entries; its 25 rows do not constitute 25 replications of the target effect. [Review and access record](../../11_extended_evidence_audit/detailed_paper_reviews.md)
+
+## Addendum: second independent review (Claude Code, 16 Dec 2026)
+
+| Tempting claim | Why unsupported | What could address it |
+|---|---|---|
+| "Lower FOMO in B shows participants detected manipulation." | At least four bundled components (C2, C3, C4, C6) predict lower B FOMO; only two involve the seller's honesty. | Free-recall coding; an explicit-extension arm; a no-history control. |
+| "A is the neutral control." | A shows a genuinely depleting timer, an active scarcity history. | A current-visit-only (no-history) arm. |
+| "MC1 accuracy shows B readers were less attentive" (or more). | The correct options demand different operations (arithmetic versus noticing an increase). | Arm-specific descriptive reporting only. |
+| "Checkout share approximates conversion." | Hypothetical-choice bias (median 1.35× in WTP terms, skewed) and no cost. | A consequential choice task. |
+| "A null H2 means timer history does not affect urges." | Vignettes may attenuate visceral urges. Power at 75 per arm is 80% only for \|d\| ≥ 0.46. | Live or incentivized tasks; a larger N. |
+| "The historical 51 are a sample whose blanks and straight-liners reflect respondents." | They contain planted fixture patterns: two all-4 rows, an answer key for careless responders, and FOMO missingness only in A (Fisher p = .023). | Treat them as a software fixture, not a cohort. |

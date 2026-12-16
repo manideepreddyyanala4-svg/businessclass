@@ -27,3 +27,38 @@ The archived sample itself illustrates the issue. In the null example, B−A urg
 | Resampling the original 51 | Test ingestion of legacy patterns. | Cannot add independent evidence or recover the missing historical generating process. |
 | LLM-generated personas or hybrid narration | Generate hypotheses for review. Bisbee et al. found that LLM means could resemble a human survey while variation and regressions differed. [Study](https://doi.org/10.1017/pan.2024.5) | Do not use generated narratives to calibrate numbers, fill blanks or adjudicate contradictions. Use human sources and explicit scenarios. |
 | Fitted ordinal, latent-variable or Bayesian multilevel model | Model item thresholds, dependencies and uncertainty if suitable observations and sample size become available. | A prior-only model adds unanchored parameters here. Compare against simpler models on a genuine holdout before adopting it. |
+
+## Addendum: second independent review with executed checks (Claude Code, 16 Dec 2026)
+
+Astra's review inspected the code without running it. This review **ran** the frozen package in a scratch copy, outside the repository, on Python 3.13.18 with mpmath 1.3.0.
+
+### Verified by execution
+
+| Claim | Result |
+|---|---|
+| 14 automated tests pass | **Confirmed**: 14/14 OK. |
+| Byte-identical reproducibility | **Confirmed** for `synthetic_responses.csv`, `sample_diagnostics.json`, `sensitivity_summary.csv` and `score_histograms.txt`. `manifest.json` differs only in the recorded Python patch version (3.13.12 → 3.13.18). |
+| Latent FOMO–urge covariance 0.4448 (0.5073 item-level with style) | **Confirmed** analytically. Observed complete-score correlations under the null at n = 20,000/arm: FOMO–IBU **.458**, FOMO–CR **.261**, IBU–CR **.067**. The FOMO–CR link comes from the `deadline_fomo` = 0.22 shared shock. |
+| Earlier-urgency term applies to every B record | **Confirmed**. The multiplier `0.5 + p_notice` ranges 0.51–1.50 (mean 1.07) and correlates **0.99** with the attention draw. |
+
+### New findings
+
+1. **Seed nesting (practical risk for the 150-record plan).** `derived_seed(seed, "generation", arm)` omits scenario, batch and sample size. A 75/arm run with the archived seed 121605 reproduces the archived 25/arm example **exactly as its first 25 rows per arm**, and arm A is identical across all scenarios. A "new" 75/75 cohort made with the default seed would silently contain the published example rows. **Required change:** include `generator_version` and `batch_id` in the derivation and refuse seed 121605 for new batches.
+2. **H3 bias, quantified.** Add a scenario that shifts only FOMO in B (−0.8 latent) and leaves IBU untouched. At n = 20,000/arm the frozen H3 analysis returns total IBU B−A = +0.007, **indirect (a×b) = −0.299 and direct = +0.305**. The shared drivers create an "indirect effect" offset by an equal "direct effect" with **zero** causal path. This demonstrates mechanically why H3 must stay exploratory.
+3. **Direction of the attention coupling is an unexamined psychological claim.** Making earlier urgency *increase* with attention implies that careful readers are most affected by a heuristic cue. Restriction-cue evidence (Inman et al. 1997: effects concentrated in low need-for-cognition participants) points the other way. Neither direction is established. The code should allow both, plus attention-independent gating. See [modeling requirements §10](human_behavior_knowledge_base/codex_psychological_modeling_requirements.md).
+4. **The null resembles the legacy fixture.** Null checkout rate 34.4% versus legacy 17/51 = 33.3%; null FOMO–IBU .46 versus legacy within-arm .48/.54. The README states no tuning to the legacy fixture, and nothing contradicts that. Resemblance to an AI-generated fixture is **not validation in either direction**.
+
+### Does the simulator represent mechanisms or only produce consistent output?
+
+Honest answer: **it produces internally consistent ordinal output under stipulated arm shifts. It does not represent psychological processes, and it should not claim to.** Its structure (correlated latent constructs → item thresholds → observation mask) is a standard measurement model (graded-response / Thurstonian family). Its psychological content is limited to (a) the *signs and sizes* of scenario shifts, which are inputs, (b) which constructs share drivers, and (c) what drives omission. Recovering a scenario's shift from its output is circular by construction. The non-circular lessons it can teach are:
+
+- sampling variability at a given n;
+- how selective missingness and complete-block scoring move observed contrasts;
+- that H3 can be non-zero without mediation;
+- observational equivalence: different mechanisms produce identical summaries.
+
+These are worth teaching, and the simpler alternatives cannot show all four. **Retain it, with the changes in the [implementation instructions](codex_implementation_instructions.md).** Do not add process-level psychology (personas, appraisal chains, LLM narratives), because those would add unidentifiable parameters without adding any of the four lessons.
+
+### RNG and reproducibility notes
+
+`random.Random` (Mersenne Twister) is seeded with a 64-bit SHA-256 derivation. `random.gauss` keeps an internal cached second deviate, so draw order matters. It is stable because every record consumes a fixed number of draws. Byte-reproducibility also depends on CPython's float `repr` and the `random` algorithms, both stable across 3.x, and on mpmath for t quantiles. Pin the interpreter minor version in the manifest; patch versions were shown harmless here.

@@ -13,3 +13,11 @@
 9. Audit with the [implementation acceptance criteria](../codex_implementation_instructions.md) and [human validation conditions](../empirical_validation_requirements.md). Passing range, scoring and reproducibility tests supports software claims only. Report what remains unmeasured in every classroom interpretation.
 
 **Acceptance example in words.** A report that sees lower B credibility and unchanged urge may describe those two simulated outcomes and the configured shifts that produced them. It may identify product appeal or independent valuation as possible human explanations. It may not claim that students recognized manipulation, that a private conflict occurred, or that a measured human fraction would abandon checkout.
+
+## Addendum: second independent review (Claude Code, 16 Dec 2026)
+
+10. **Gated B-shift components.** Replace the hard-coded `(0.5 + p_notice)` and `noticed` multipliers with a per-component `gate` in `{"all", "noticed", "not_noticed", "attention_increasing", "attention_decreasing"}`. Keep V1 reproducible by encoding V1 as `earlier: attention_increasing_offset` (exactly `0.5 + p_notice`) and `discrepancy: noticed`. This one change can represent C1–C6 without new latent traits.
+11. **Fresh seed namespace.** Derive streams from `(seed, generator_version, batch_id, arm)`. Seed 121605 is reserved for the archived example; a 75/arm run with it reproduces the 300-example rows as prefixes.
+12. **H3 teaching scenario.** Add `fomo_only` (B shift on FOMO only, zero on IBU). Under this scenario the frozen analysis returns indirect ≈ −0.30 and direct ≈ +0.31 at n = 20,000/arm while total IBU B−A ≈ 0. Use it to teach why H3 cannot establish mediation.
+13. **No arm-comparable "attention" from MC1.** Do not create metrics or plots that compare MC1 accuracy between arms as attention.
+14. **Fixture rows are not respondents.** Never use the historical 51 (with planted straight-liners and asymmetric blanks) to set parameters, donor distributions for new rows or acceptance bands.
