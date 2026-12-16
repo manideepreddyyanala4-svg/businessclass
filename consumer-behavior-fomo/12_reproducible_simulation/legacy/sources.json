@@ -1,0 +1,36 @@
+{
+  "workbooks": {
+    "A": {
+      "file": "AI_SIMULATION_v2_FOMO_Form_A_Responses.xlsx",
+      "sha256": "af277cfba2eeeb8592b2a643b30ba105be4f976d9eb29b2b13ee0e7f604f5194",
+      "rows": 26
+    },
+    "B": {
+      "file": "AI_SIMULATION_v2_FOMO_Form_B_Responses.xlsx",
+      "sha256": "deb3654279ecb0f0e1f96a04a104ebbc9755a98c3e03fa4f36cbaad7fd04d04f",
+      "rows": 25
+    }
+  },
+  "companion_answer_key": {
+    "file": "AI_SIMULATION_v2_answer_key_careless_responders.xlsx",
+    "sha256": "36db7dd11637abf45326f64b9dad3547f0b3f1edde28a64fc2bce65f88ecfb52"
+  },
+  "stimuli": {
+    "A": {
+      "file": "previous_survey_stimulus_A.png",
+      "sha256": "872b2313d98ffed41b4c546da31e5ccbc452cd210a9e1007d573cfb09e0c73a8"
+    },
+    "B": {
+      "file": "previous_survey_stimulus_B.png",
+      "sha256": "50b498bee53948a055c720625e63c001d67412fc8775cf3542b8d360a08f7c71"
+    }
+  },
+  "review_pdf": {
+    "file": "Reddy_FOMO_Questionnaire_English_Professor_Review_REVISED.pdf",
+    "sha256": "1c543874cb38e3422ede6e3ea6a13f848a64fe5cf911527557a56cb8e73bafe8"
+  },
+  "submission_manuscript": {
+    "file": "Reddy_FOMO_Chapters_1_2_3_Professor_Submission.docx",
+    "sha256": "3aa3635d6809fd2346dc764ff0a7cefb6a3aca85288873d13e60c117f827639e"
+  }
+}

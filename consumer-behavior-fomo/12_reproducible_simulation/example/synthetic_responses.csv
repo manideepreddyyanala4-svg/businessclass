@@ -1,0 +1,301 @@
+data_status,scenario,synthetic_id,assigned_arm,FOMO1,FOMO2,FOMO3,FOMO4,IBU1,IBU2,IBU3,CHECKOUT,CR1,CR2,CR3,CR4,MC1,MC2
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0001,A,6,7,5,3,2,6,4,Leave the offer,7,6,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0002,A,5,4,7,5,7,6,5,Continue to simulated checkout,6,4,5,6,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0003,A,5,6,3,4,6,6,7,Leave the offer,3,3,3,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0004,A,5,5,6,5,7,6,6,Leave the offer,1,3,2,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0005,A,7,7,7,7,4,7,7,Continue to simulated checkout,6,4,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0006,A,4,3,3,3,2,3,2,Leave the offer,3,3,5,4,Cannot tell,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0007,A,4,3,2,2,4,4,4,Continue to simulated checkout,5,5,2,5,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0008,A,4,4,4,5,3,2,2,Leave the offer,7,7,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0009,A,2,3,3,1,1,6,2,Leave the offer,5,1,2,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0010,A,4,4,5,1,3,3,2,Leave the offer,5,7,5,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0011,A,3,2,3,3,3,5,4,Leave the offer,4,3,4,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0012,A,5,5,5,,4,4,4,Continue to simulated checkout,5,4,5,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0013,A,7,7,5,7,5,3,3,Leave the offer,6,4,3,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0014,A,5,5,2,6,1,1,1,Continue to simulated checkout,4,5,2,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0015,A,5,1,5,4,3,4,4,Continue to simulated checkout,,5,6,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0016,A,2,5,3,3,4,3,4,Continue to simulated checkout,5,6,4,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0017,A,1,1,1,1,1,1,1,Leave the offer,5,7,3,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0018,A,4,5,1,5,1,2,1,Leave the offer,4,5,3,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0019,A,6,6,6,7,5,5,3,Leave the offer,3,5,3,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0020,A,1,4,4,3,7,7,5,Leave the offer,6,4,5,4,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0021,A,4,4,4,3,5,1,4,Leave the offer,5,5,2,5,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0022,A,3,1,3,2,3,4,4,Leave the offer,3,3,2,1,Cannot tell,01:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0023,A,5,5,3,3,2,2,4,Leave the offer,5,5,6,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0024,A,3,3,2,1,1,3,1,Leave the offer,7,5,7,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-A-0025,A,6,2,4,6,3,4,5,Leave the offer,7,6,6,7,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0001,B,1,1,3,1,1,2,1,Leave the offer,6,1,3,2,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0002,B,3,3,6,4,3,5,3,Continue to simulated checkout,,3,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0003,B,5,6,5,5,3,4,6,Leave the offer,4,5,3,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0004,B,4,4,2,6,7,7,6,Continue to simulated checkout,3,2,2,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0005,B,4,3,1,1,1,1,1,Leave the offer,2,3,2,3,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0006,B,4,1,4,5,1,2,3,Leave the offer,2,4,4,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0007,B,7,6,7,6,7,3,4,Leave the offer,4,7,6,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0008,B,7,6,7,6,4,7,5,Continue to simulated checkout,7,7,4,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0009,B,2,2,1,1,2,1,1,Leave the offer,4,3,1,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0010,B,4,4,6,2,3,2,2,Leave the offer,6,6,6,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0011,B,3,3,4,3,3,3,2,Leave the offer,5,4,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0012,B,3,4,4,5,3,4,4,Leave the offer,6,7,7,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0013,B,7,6,3,7,7,4,7,Continue to simulated checkout,5,3,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0014,B,7,7,5,7,6,5,7,Continue to simulated checkout,7,7,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0015,B,3,4,3,4,3,2,2,Leave the offer,4,5,5,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0016,B,5,2,3,1,4,4,4,Continue to simulated checkout,6,5,6,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0017,B,3,4,3,4,2,3,4,Leave the offer,4,6,4,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0018,B,5,7,7,6,7,6,7,Continue to simulated checkout,4,3,5,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0019,B,4,5,7,7,1,2,1,Leave the offer,6,3,4,6,Appeared to restart / show more time than expected,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0020,B,5,5,5,5,7,7,6,Leave the offer,6,1,2,1,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0021,B,4,2,3,2,2,1,1,Continue to simulated checkout,5,5,4,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0022,B,5,1,5,3,5,4,7,Continue to simulated checkout,3,2,6,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0023,B,,2,2,2,2,2,1,Continue to simulated checkout,5,6,5,4,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0024,B,4,4,2,2,3,6,5,Continue to simulated checkout,4,3,6,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,null,SYN-null-B-0025,B,1,1,1,1,2,3,3,,,,,,,
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0001,A,6,7,5,3,2,6,4,Leave the offer,7,6,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0002,A,5,4,7,5,7,6,5,Continue to simulated checkout,6,4,5,6,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0003,A,5,6,3,4,6,6,7,Leave the offer,3,3,3,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0004,A,5,5,6,5,7,6,6,Leave the offer,1,3,2,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0005,A,7,7,7,7,4,7,7,Continue to simulated checkout,6,4,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0006,A,4,3,3,3,2,3,2,Leave the offer,3,3,5,4,Cannot tell,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0007,A,4,3,2,2,4,4,4,Continue to simulated checkout,5,5,2,5,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0008,A,4,4,4,5,3,2,2,Leave the offer,7,7,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0009,A,2,3,3,1,1,6,2,Leave the offer,5,1,2,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0010,A,4,4,5,1,3,3,2,Leave the offer,5,7,5,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0011,A,3,2,3,3,3,5,4,Leave the offer,4,3,4,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0012,A,5,5,5,,4,4,4,Continue to simulated checkout,5,4,5,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0013,A,7,7,5,7,5,3,3,Leave the offer,6,4,3,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0014,A,5,5,2,6,1,1,1,Continue to simulated checkout,4,5,2,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0015,A,5,1,5,4,3,4,4,Continue to simulated checkout,,5,6,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0016,A,2,5,3,3,4,3,4,Continue to simulated checkout,5,6,4,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0017,A,1,1,1,1,1,1,1,Leave the offer,5,7,3,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0018,A,4,5,1,5,1,2,1,Leave the offer,4,5,3,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0019,A,6,6,6,7,5,5,3,Leave the offer,3,5,3,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0020,A,1,4,4,3,7,7,5,Leave the offer,6,4,5,4,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0021,A,4,4,4,3,5,1,4,Leave the offer,5,5,2,5,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0022,A,3,1,3,2,3,4,4,Leave the offer,3,3,2,1,Cannot tell,01:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0023,A,5,5,3,3,2,2,4,Leave the offer,5,5,6,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0024,A,3,3,2,1,1,3,1,Leave the offer,7,5,7,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-A-0025,A,6,2,4,6,3,4,5,Leave the offer,7,6,6,7,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0001,B,2,2,5,2,1,3,2,Leave the offer,5,1,2,1,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0002,B,4,4,6,5,3,5,3,Continue to simulated checkout,,3,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0003,B,6,7,6,7,4,5,7,Leave the offer,4,5,3,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0004,B,5,5,3,6,7,7,7,Continue to simulated checkout,3,2,2,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0005,B,5,4,1,1,2,2,1,Leave the offer,1,2,1,2,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0006,B,5,2,5,7,2,3,4,Leave the offer,2,3,3,1,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0007,B,7,7,7,7,7,4,5,Leave the offer,4,7,5,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0008,B,7,7,7,7,5,7,5,Continue to simulated checkout,7,7,4,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0009,B,3,3,2,2,2,1,1,Leave the offer,3,3,1,1,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0010,B,5,6,7,3,4,3,3,Leave the offer,6,5,5,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0011,B,4,4,5,4,3,4,2,Leave the offer,5,4,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0012,B,4,5,5,6,4,4,4,Leave the offer,5,6,6,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0013,B,7,7,5,7,7,4,7,Continue to simulated checkout,4,3,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0014,B,7,7,7,7,7,6,7,Continue to simulated checkout,7,7,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0015,B,4,5,4,5,4,3,2,Leave the offer,4,4,5,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0016,B,6,3,5,2,5,5,4,Continue to simulated checkout,5,4,5,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0017,B,4,5,4,5,3,4,4,Leave the offer,4,5,3,2,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0018,B,6,7,7,6,7,7,7,Continue to simulated checkout,4,3,5,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0019,B,5,6,7,7,2,2,1,Leave the offer,6,3,4,6,Appeared to restart / show more time than expected,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0020,B,6,6,6,6,7,7,7,Leave the offer,5,1,1,1,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0021,B,5,3,4,3,2,1,2,Continue to simulated checkout,4,5,3,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0022,B,6,2,6,4,6,5,7,Continue to simulated checkout,3,2,6,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0023,B,,2,2,3,3,2,1,Continue to simulated checkout,5,6,5,4,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0024,B,5,5,3,3,4,6,6,Continue to simulated checkout,4,2,5,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,positive,SYN-positive-B-0025,B,1,2,2,1,3,4,4,,,,,,,
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0001,A,6,7,5,3,2,6,4,Leave the offer,7,6,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0002,A,5,4,7,5,7,6,5,Continue to simulated checkout,6,4,5,6,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0003,A,5,6,3,4,6,6,7,Leave the offer,3,3,3,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0004,A,5,5,6,5,7,6,6,Leave the offer,1,3,2,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0005,A,7,7,7,7,4,7,7,Continue to simulated checkout,6,4,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0006,A,4,3,3,3,2,3,2,Leave the offer,3,3,5,4,Cannot tell,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0007,A,4,3,2,2,4,4,4,Continue to simulated checkout,5,5,2,5,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0008,A,4,4,4,5,3,2,2,Leave the offer,7,7,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0009,A,2,3,3,1,1,6,2,Leave the offer,5,1,2,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0010,A,4,4,5,1,3,3,2,Leave the offer,5,7,5,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0011,A,3,2,3,3,3,5,4,Leave the offer,4,3,4,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0012,A,5,5,5,,4,4,4,Continue to simulated checkout,5,4,5,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0013,A,7,7,5,7,5,3,3,Leave the offer,6,4,3,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0014,A,5,5,2,6,1,1,1,Continue to simulated checkout,4,5,2,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0015,A,5,1,5,4,3,4,4,Continue to simulated checkout,,5,6,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0016,A,2,5,3,3,4,3,4,Continue to simulated checkout,5,6,4,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0017,A,1,1,1,1,1,1,1,Leave the offer,5,7,3,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0018,A,4,5,1,5,1,2,1,Leave the offer,4,5,3,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0019,A,6,6,6,7,5,5,3,Leave the offer,3,5,3,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0020,A,1,4,4,3,7,7,5,Leave the offer,6,4,5,4,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0021,A,4,4,4,3,5,1,4,Leave the offer,5,5,2,5,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0022,A,3,1,3,2,3,4,4,Leave the offer,3,3,2,1,Cannot tell,01:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0023,A,5,5,3,3,2,2,4,Leave the offer,5,5,6,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0024,A,3,3,2,1,1,3,1,Leave the offer,7,5,7,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-A-0025,A,6,2,4,6,3,4,5,Leave the offer,7,6,6,7,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0001,B,1,1,2,1,1,1,1,Leave the offer,4,1,1,1,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0002,B,3,3,6,4,3,5,3,Continue to simulated checkout,,3,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0003,B,5,6,5,5,3,4,6,Leave the offer,4,5,3,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0004,B,4,4,2,6,7,7,6,Continue to simulated checkout,3,2,2,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0005,B,3,2,1,1,1,1,1,Leave the offer,1,1,1,1,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0006,B,2,1,3,4,1,1,1,Leave the offer,1,2,2,1,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0007,B,6,5,7,5,5,2,3,Leave the offer,3,6,4,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0008,B,5,5,7,5,3,7,4,Continue to simulated checkout,6,7,3,2,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0009,B,1,1,1,1,1,1,1,Leave the offer,3,2,1,1,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0010,B,3,3,4,1,2,1,1,Leave the offer,5,4,5,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0011,B,3,3,4,3,3,3,2,Leave the offer,5,4,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0012,B,2,3,3,4,2,3,2,Leave the offer,5,5,5,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0013,B,6,5,2,7,7,2,7,Continue to simulated checkout,3,2,3,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0014,B,7,7,5,7,6,5,7,Continue to simulated checkout,7,7,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0015,B,2,3,2,3,2,1,1,Leave the offer,3,4,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0016,B,4,1,2,1,3,3,2,Continue to simulated checkout,5,4,5,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0017,B,2,3,2,2,1,2,2,Leave the offer,3,4,2,1,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0018,B,5,7,7,6,7,6,7,Continue to simulated checkout,4,3,5,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0019,B,4,5,7,7,1,2,1,Leave the offer,6,3,4,6,Appeared to restart / show more time than expected,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0020,B,4,3,4,4,6,6,5,Leave the offer,4,1,1,1,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0021,B,3,1,2,1,1,1,1,Leave the offer,3,4,3,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0022,B,5,1,5,3,5,4,7,Continue to simulated checkout,3,2,6,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0023,B,,2,2,2,2,2,1,Continue to simulated checkout,5,6,5,4,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0024,B,3,3,1,1,2,4,4,Continue to simulated checkout,3,2,4,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,negative,SYN-negative-B-0025,B,1,1,1,1,1,2,2,,,,,,,
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0001,A,6,7,5,3,2,6,4,Leave the offer,7,6,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0002,A,5,4,7,5,7,6,5,Continue to simulated checkout,6,4,5,6,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0003,A,5,6,3,4,6,6,7,Leave the offer,3,3,3,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0004,A,5,5,6,5,7,6,6,Leave the offer,1,3,2,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0005,A,7,7,7,7,4,7,7,Continue to simulated checkout,6,4,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0006,A,4,3,3,3,2,3,2,Leave the offer,3,3,5,4,Cannot tell,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0007,A,4,3,2,2,4,4,4,Continue to simulated checkout,5,5,2,5,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0008,A,4,4,4,5,3,2,2,Leave the offer,7,7,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0009,A,2,3,3,1,1,6,2,Leave the offer,5,1,2,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0010,A,4,4,5,1,3,3,2,Leave the offer,5,7,5,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0011,A,3,2,3,3,3,5,4,Leave the offer,4,3,4,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0012,A,5,5,5,,4,4,4,Continue to simulated checkout,5,4,5,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0013,A,7,7,5,7,5,3,3,Leave the offer,6,4,3,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0014,A,5,5,2,6,1,1,1,Continue to simulated checkout,4,5,2,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0015,A,5,1,5,4,3,4,4,Continue to simulated checkout,,5,6,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0016,A,2,5,3,3,4,3,4,Continue to simulated checkout,5,6,4,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0017,A,1,1,1,1,1,1,1,Leave the offer,5,7,3,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0018,A,4,5,1,5,1,2,1,Leave the offer,4,5,3,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0019,A,6,6,6,7,5,5,3,Leave the offer,3,5,3,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0020,A,1,4,4,3,7,7,5,Leave the offer,6,4,5,4,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0021,A,4,4,4,3,5,1,4,Leave the offer,5,5,2,5,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0022,A,3,1,3,2,3,4,4,Leave the offer,3,3,2,1,Cannot tell,01:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0023,A,5,5,3,3,2,2,4,Leave the offer,5,5,6,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0024,A,3,3,2,1,1,3,1,Leave the offer,7,5,7,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-A-0025,A,6,2,4,6,3,4,5,Leave the offer,7,6,6,7,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0001,B,1,1,4,1,1,2,1,Leave the offer,5,1,1,1,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0002,B,3,3,6,5,3,5,3,Continue to simulated checkout,,3,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0003,B,6,7,6,6,3,5,6,Leave the offer,4,5,3,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0004,B,4,5,3,6,7,7,7,Continue to simulated checkout,3,2,2,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0005,B,4,3,1,1,1,1,1,Leave the offer,1,1,1,1,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0006,B,4,1,4,5,1,2,3,Leave the offer,1,2,2,1,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0007,B,7,6,7,6,6,3,4,Leave the offer,3,6,5,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0008,B,6,6,7,6,4,7,5,Continue to simulated checkout,7,7,3,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0009,B,2,2,1,1,2,1,1,Leave the offer,3,2,1,1,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0010,B,4,4,6,2,3,2,2,Leave the offer,5,5,5,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0011,B,3,3,5,4,3,4,2,Leave the offer,5,4,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0012,B,3,4,4,5,3,3,3,Leave the offer,5,5,5,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0013,B,7,6,3,7,7,4,7,Continue to simulated checkout,4,2,3,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0014,B,7,7,6,7,7,6,7,Continue to simulated checkout,7,7,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0015,B,3,4,3,4,3,2,1,Leave the offer,3,4,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0016,B,5,2,4,1,4,4,4,Continue to simulated checkout,5,4,5,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0017,B,3,4,3,4,2,3,4,Leave the offer,3,4,2,2,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0018,B,6,7,7,6,7,7,7,Continue to simulated checkout,4,3,5,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0019,B,5,5,7,7,2,2,1,Leave the offer,6,3,4,6,Appeared to restart / show more time than expected,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0020,B,5,5,5,5,7,7,6,Leave the offer,4,1,1,1,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0021,B,4,2,3,2,1,1,1,Leave the offer,4,4,3,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0022,B,6,2,5,4,6,5,7,Continue to simulated checkout,3,2,6,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0023,B,,2,2,2,3,2,1,Continue to simulated checkout,5,6,5,4,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0024,B,4,4,2,2,3,5,5,Continue to simulated checkout,3,2,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,competing,SYN-competing-B-0025,B,1,1,1,1,2,3,3,,,,,,,
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0001,A,6,7,5,3,2,6,4,Leave the offer,7,6,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0002,A,5,4,7,5,7,6,5,Continue to simulated checkout,6,4,5,6,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0003,A,5,6,3,4,6,6,7,Leave the offer,3,3,3,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0004,A,5,5,6,5,7,6,6,Leave the offer,1,3,2,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0005,A,7,7,7,7,4,7,7,Continue to simulated checkout,6,4,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0006,A,4,3,3,3,2,3,2,Leave the offer,3,3,5,4,Cannot tell,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0007,A,4,3,2,2,4,4,4,Continue to simulated checkout,5,5,2,5,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0008,A,4,4,4,5,3,2,2,Leave the offer,7,7,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0009,A,2,3,3,1,1,6,2,Leave the offer,5,1,2,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0010,A,4,4,5,1,3,3,2,Leave the offer,5,7,5,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0011,A,3,2,3,3,3,5,4,Leave the offer,4,3,4,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0012,A,5,5,5,,4,4,4,Continue to simulated checkout,5,4,5,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0013,A,7,7,5,7,5,3,3,Leave the offer,6,4,3,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0014,A,5,5,2,6,1,1,1,Continue to simulated checkout,4,5,2,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0015,A,5,1,5,4,3,4,4,Continue to simulated checkout,,5,6,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0016,A,2,5,3,3,4,3,4,Continue to simulated checkout,5,6,4,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0017,A,1,1,1,1,1,1,1,Leave the offer,5,7,3,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0018,A,4,5,1,5,1,2,1,Leave the offer,4,5,3,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0019,A,6,6,6,7,5,5,3,Leave the offer,3,5,3,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0020,A,1,4,4,3,7,7,5,Leave the offer,6,4,5,4,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0021,A,4,4,4,3,5,1,4,Leave the offer,5,5,2,5,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0022,A,3,1,3,2,3,4,4,Leave the offer,3,3,2,1,Cannot tell,01:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0023,A,5,5,3,3,2,2,4,Leave the offer,5,5,6,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0024,A,3,3,2,1,1,3,1,Leave the offer,7,5,7,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-A-0025,A,6,2,4,6,3,4,5,Leave the offer,7,6,6,7,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0001,B,1,1,3,1,1,2,1,Leave the offer,4,1,1,1,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0002,B,3,3,6,4,3,5,3,Continue to simulated checkout,,3,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0003,B,5,6,5,5,3,4,6,Leave the offer,4,5,3,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0004,B,4,4,2,6,7,7,6,Continue to simulated checkout,3,2,2,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0005,B,4,3,1,1,1,1,1,Leave the offer,1,1,1,1,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0006,B,4,1,4,5,1,2,3,Leave the offer,1,2,2,1,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0007,B,7,6,7,6,7,3,4,Leave the offer,3,6,4,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0008,B,7,6,7,6,4,7,5,Continue to simulated checkout,6,6,3,2,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0009,B,2,2,1,1,2,1,1,Leave the offer,2,2,1,1,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0010,B,4,4,6,2,3,2,2,Leave the offer,5,4,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0011,B,3,3,4,3,3,3,2,Leave the offer,5,4,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0012,B,3,4,4,5,3,4,4,Leave the offer,4,5,5,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0013,B,7,6,3,7,7,4,7,Continue to simulated checkout,3,2,3,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0014,B,7,7,5,7,6,5,7,Continue to simulated checkout,7,7,7,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0015,B,3,4,3,4,3,2,2,Leave the offer,3,3,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0016,B,5,2,3,1,4,4,4,Leave the offer,4,3,5,6,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0017,B,3,4,3,4,2,3,4,Leave the offer,3,4,2,1,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0018,B,5,7,7,6,7,6,7,Continue to simulated checkout,4,3,5,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0019,B,4,5,7,7,1,2,1,Leave the offer,6,3,4,6,Appeared to restart / show more time than expected,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0020,B,5,5,5,5,7,7,6,Leave the offer,4,1,1,1,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0021,B,4,2,3,2,2,1,1,Leave the offer,3,4,2,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0022,B,5,1,5,3,5,4,7,Continue to simulated checkout,3,2,6,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0023,B,,2,2,2,2,2,1,Continue to simulated checkout,5,6,5,4,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0024,B,4,4,2,2,3,6,5,Leave the offer,3,1,4,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,decoupled,SYN-decoupled-B-0025,B,1,1,1,1,2,3,3,,,,,,,
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0001,A,6,7,5,3,2,6,4,Leave the offer,7,6,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0002,A,5,4,7,5,7,6,5,Continue to simulated checkout,6,4,5,6,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0003,A,5,6,3,4,6,6,7,Leave the offer,3,3,3,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0004,A,5,5,6,5,7,6,6,Leave the offer,1,3,2,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0005,A,7,7,7,7,4,7,7,Continue to simulated checkout,6,4,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0006,A,4,3,3,3,2,3,2,Leave the offer,3,3,5,4,Cannot tell,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0007,A,4,3,2,2,4,4,4,Continue to simulated checkout,5,5,2,5,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0008,A,4,4,4,5,3,2,2,Leave the offer,7,7,7,7,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0009,A,2,3,3,1,1,6,2,Leave the offer,5,1,2,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0010,A,4,4,5,1,3,3,2,Leave the offer,5,,5,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0011,A,3,2,3,3,3,5,4,Leave the offer,4,3,4,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0012,A,5,5,5,,4,4,4,Continue to simulated checkout,5,4,5,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0013,A,7,7,5,7,5,3,3,Leave the offer,6,4,3,3,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0014,A,5,5,2,,1,1,1,Continue to simulated checkout,4,5,2,5,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0015,A,5,1,5,4,3,4,4,Continue to simulated checkout,,5,6,4,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0016,A,2,5,3,3,4,3,4,Continue to simulated checkout,5,6,4,4,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0017,A,1,1,1,1,1,1,1,Leave the offer,5,7,3,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0018,A,4,5,1,5,1,2,1,Leave the offer,4,5,3,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0019,A,6,6,6,,5,5,3,Leave the offer,3,5,3,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0020,A,1,4,4,3,7,7,5,Leave the offer,,4,5,4,Continued counting down in line with elapsed time,
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0021,A,4,4,4,3,5,1,4,Leave the offer,5,5,2,5,Continued counting down in line with elapsed time,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0022,A,3,1,3,2,3,4,4,Leave the offer,3,3,2,1,Cannot tell,01:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0023,A,5,5,3,3,2,2,4,Leave the offer,5,5,6,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0024,A,3,3,2,1,1,3,1,Leave the offer,7,5,7,4,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-A-0025,A,6,2,4,6,3,4,5,Leave the offer,7,6,6,,Cannot tell,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0001,B,1,1,3,1,1,2,1,Leave the offer,6,1,3,2,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0002,B,3,3,6,4,3,5,3,Continue to simulated checkout,,3,5,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0003,B,5,6,5,5,3,4,6,Leave the offer,4,5,3,5,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0004,B,4,4,2,6,7,,6,Continue to simulated checkout,3,2,2,6,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0005,B,4,3,1,1,1,1,1,Leave the offer,2,3,2,3,Appeared to restart / show more time than expected,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0006,B,4,1,,5,1,2,3,Leave the offer,2,4,4,2,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0007,B,,,7,6,7,3,4,Leave the offer,4,7,6,,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0008,B,,,,6,4,7,5,Continue to simulated checkout,7,7,4,4,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0009,B,2,2,1,1,2,1,1,Leave the offer,4,3,1,2,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0010,B,4,4,6,2,3,2,2,Leave the offer,6,6,6,5,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0011,B,3,3,4,3,3,3,2,Leave the offer,5,4,7,,,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0012,B,3,4,4,5,3,4,4,Leave the offer,6,7,7,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0013,B,7,6,3,7,7,4,,Continue to simulated checkout,5,3,4,3,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0014,B,7,7,5,7,6,5,7,Continue to simulated checkout,7,7,,7,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0015,B,3,4,3,4,3,2,2,Leave the offer,4,5,5,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0016,B,5,2,3,1,4,4,4,Continue to simulated checkout,6,5,6,7,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0017,B,3,4,3,4,2,3,4,Leave the offer,4,6,4,3,Continued counting down in line with elapsed time,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0018,B,,7,7,6,,6,7,Continue to simulated checkout,4,3,5,,Continued counting down in line with elapsed time,Cannot remember
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0019,B,4,5,7,7,1,2,1,Leave the offer,6,3,4,6,Appeared to restart / show more time than expected,09:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0020,B,5,5,5,5,7,7,6,Leave the offer,,1,2,1,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0021,B,4,2,3,2,2,1,1,Continue to simulated checkout,5,5,4,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0022,B,5,1,5,3,5,4,,Continue to simulated checkout,3,2,6,,Cannot tell,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0023,B,1,2,2,2,2,2,1,Continue to simulated checkout,,,5,4,Appeared to restart / show more time than expected,
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0024,B,4,4,2,2,3,6,,Continue to simulated checkout,4,3,6,4,Appeared to restart / show more time than expected,05:00
+SYNTHETIC_CLASSROOM_SCENARIO,missingness_stress,SYN-missingness_stress-B-0025,B,1,1,1,1,2,3,3,,,,,,,

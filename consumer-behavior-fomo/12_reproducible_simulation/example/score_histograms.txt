@@ -1,0 +1,164 @@
+SYNTHETIC CLASSROOM OUTPUT. Each # is one complete score.
+Bins include their lower bound and exclude their upper bound. 7 is exact.
+
+null | FOMO
+1  A #              B ###
+2  A #####          B ###
+3  A #######        B ######
+4  A #####          B ####
+5  A ###            B ####
+6  A ##             B ####
+7  A #              B 
+
+null | IBU
+1  A ####           B ######
+2  A ####           B #####
+3  A ######         B ###
+4  A ######         B ####
+5  A                B ##
+6  A #####          B #####
+7  A                B 
+
+null | CR
+1  A                B 
+2  A ###            B ###
+3  A ###            B ####
+4  A #########      B ########
+5  A ######         B ####
+6  A ##             B ###
+7  A #              B #
+
+positive | FOMO
+1  A #              B #
+2  A #####          B ###
+3  A #######        B #
+4  A #####          B #########
+5  A ###            B ##
+6  A ##             B #####
+7  A #              B ###
+
+positive | IBU
+1  A ####           B ####
+2  A ####           B ##
+3  A ######         B #######
+4  A ######         B ##
+5  A                B ####
+6  A #####          B ###
+7  A                B ###
+
+positive | CR
+1  A                B #
+2  A ###            B ####
+3  A ###            B #####
+4  A #########      B #####
+5  A ######         B ######
+6  A ##             B #
+7  A #              B #
+
+negative | FOMO
+1  A #              B #####
+2  A #####          B ######
+3  A #######        B ####
+4  A #####          B ##
+5  A ###            B #####
+6  A ##             B ##
+7  A #              B 
+
+negative | IBU
+1  A ####           B ###########
+2  A ####           B ###
+3  A ######         B ###
+4  A ######         B ##
+5  A                B ###
+6  A #####          B ###
+7  A                B 
+
+negative | CR
+1  A                B #####
+2  A ###            B ###
+3  A ###            B ###
+4  A #########      B #######
+5  A ######         B ####
+6  A ##             B 
+7  A #              B #
+
+competing | FOMO
+1  A #              B ###
+2  A #####          B ##
+3  A #######        B ######
+4  A #####          B #####
+5  A ###            B ##
+6  A ##             B ######
+7  A #              B 
+
+competing | IBU
+1  A ####           B #####
+2  A ####           B #####
+3  A ######         B ####
+4  A ######         B ####
+5  A                B #
+6  A #####          B ####
+7  A                B ##
+
+competing | CR
+1  A                B ####
+2  A ###            B ###
+3  A ###            B ####
+4  A #########      B #####
+5  A ######         B ######
+6  A ##             B 
+7  A #              B #
+
+decoupled | FOMO
+1  A #              B ###
+2  A #####          B ###
+3  A #######        B ######
+4  A #####          B ####
+5  A ###            B ####
+6  A ##             B ####
+7  A #              B 
+
+decoupled | IBU
+1  A ####           B ######
+2  A ####           B #####
+3  A ######         B ###
+4  A ######         B ####
+5  A                B ##
+6  A #####          B #####
+7  A                B 
+
+decoupled | CR
+1  A                B #####
+2  A ###            B ####
+3  A ###            B ##
+4  A #########      B ########
+5  A ######         B ###
+6  A ##             B 
+7  A #              B #
+
+missingness_stress | FOMO
+1  A #              B ####
+2  A #####          B ###
+3  A #######        B #####
+4  A ####           B ####
+5  A ###            B ####
+6  A #              B #
+7  A #              B 
+
+missingness_stress | IBU
+1  A ####           B ######
+2  A ####           B #####
+3  A ######         B ###
+4  A ######         B ###
+5  A                B #
+6  A #####          B ##
+7  A                B 
+
+missingness_stress | CR
+1  A                B 
+2  A ###            B ##
+3  A ###            B ####
+4  A ########       B ######
+5  A #####          B ##
+6  A #              B ##
+7  A #              B 

@@ -1,0 +1,43 @@
+{
+  "data_status": "SYNTHETIC_CLASSROOM_SCENARIO",
+  "version": "classroom-scenarios-1",
+  "instrument": "published-2026-12-02-archive",
+  "research_snapshot": "135e1aee56869a501aebadcfa1af173114e8718a",
+  "runtime": {
+    "python": "3.13.12",
+    "mpmath": "1.3.0"
+  },
+  "configuration": {
+    "sample_seed": 121605,
+    "sensitivity_seed": 121606,
+    "bootstrap_seed": 121607,
+    "n_per_arm": 25,
+    "bootstrap_draws": 5000,
+    "sensitivity_profiles": 24,
+    "sensitivity_trials": 8
+  },
+  "scenarios": [
+    "null",
+    "positive",
+    "negative",
+    "competing",
+    "decoupled",
+    "missingness_stress"
+  ],
+  "sample_rows": 300,
+  "sensitivity_trials": 1152,
+  "source_sha256": {
+    "questionnaire.json": "a6beafff9b4d2861a7ae706b9616fdfdbaf5da48e4b27fab93003e6678de3ff7",
+    "parameters.json": "da4e339cb1ad6b6b890b030a76129b1d4ca380aab11a3a850fb0110f6a52e530",
+    "simulate.py": "e64ab9e3de0c160675fa3352b47e29fcf7cabdef0bd378457dfed2cbb2491d47",
+    "analysis.py": "44fddae1c97ba892d157aaf13c8340f30dde43b934ce65243c6b38ecbd6113fc",
+    "study.py": "e2fcacb6e27e0c469648c262141f817d4898cc87aebf5b6f655e0f33773d8057",
+    "requirements.txt": "a699f46ed76bd216f1081b6b2330e4fb45d7c8c5a5354b208694d6590a5a8645"
+  },
+  "output_sha256": {
+    "sample_diagnostics.json": "974b8d70f1dec6e9d9ec4bdc867561f10779d0bd618f3d00381034ed9227ea11",
+    "score_histograms.txt": "74e0416b4ea4dbf4839e12e8c6f8eec513ebb68fe8949015469a1dcfc20f4e6d",
+    "sensitivity_summary.csv": "532d331ecc1962578f0d9bebef5ee1d6f2c754252327c782e8022ad397b6a036",
+    "synthetic_responses.csv": "a4454e1fac1367370d86a53799b18b19de005701b554f346bc8a8c15b75ada89"
+  }
+}

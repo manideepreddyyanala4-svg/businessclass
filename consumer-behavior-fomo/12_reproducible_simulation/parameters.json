@@ -1,0 +1,180 @@
+{
+  "version": "classroom-scenarios-1",
+  "runtime": {
+    "sample_seed": 121605,
+    "sensitivity_seed": 121606,
+    "bootstrap_seed": 121607,
+    "n_per_arm": 25,
+    "bootstrap_draws": 5000,
+    "sensitivity_profiles": 24,
+    "sensitivity_trials": 8
+  },
+  "ordinal": {
+    "thresholds": [
+      -1.55,
+      -0.95,
+      -0.33,
+      0.33,
+      0.95,
+      1.55
+    ],
+    "threshold_scale": 1,
+    "item_noise": 0.8,
+    "style": 0.25,
+    "offsets": {
+      "FOMO1": 0.1,
+      "FOMO2": 0,
+      "FOMO3": 0.2,
+      "FOMO4": -0.25,
+      "IBU1": 0,
+      "IBU2": 0.18,
+      "IBU3": -0.18,
+      "CR1": 0.18,
+      "CR2": -0.12,
+      "CR3": -0.1,
+      "CR4": 0.02
+    }
+  },
+  "baseline": {
+    "fomo": -0.05,
+    "urge": -0.28,
+    "credibility": 0.2,
+    "valuation_fomo": 0.4,
+    "valuation_urge": 0.68,
+    "deadline_fomo": 0.22,
+    "shared_fomo_urge": 0.24,
+    "fomo_noise": 0.72,
+    "urge_noise": 0.62,
+    "credibility_noise": 0.75
+  },
+  "checkout": {
+    "intercept": -0.65,
+    "urge": 0.72,
+    "credibility": 0.24,
+    "budget": 0.72
+  },
+  "checks": {
+    "notice_intercept": 0.35,
+    "notice_attention": 1.1,
+    "mc1_success_if_noticed": 0.88,
+    "mc1_unsure": 0.6,
+    "mc1_guess_expected": 0.5,
+    "recall_intercept": 1.1,
+    "recall_attention": 0.85,
+    "mc2_unsure": 0.63,
+    "guess_earlier": 0.68
+  },
+  "missing": {
+    "item_logit": -4.7,
+    "attention": -0.35,
+    "check_extra": 0.4,
+    "late_page_probability": 0.015,
+    "arm_b_extra": 0,
+    "outcome_logit_slope": 0
+  },
+  "scenarios": {
+    "null": {
+      "description": "Arm-invariant outcomes",
+      "earlier": {},
+      "discrepancy": {},
+      "missing_b_extra": 0
+    },
+    "positive": {
+      "description": "Earlier urgency carries over",
+      "earlier": {
+        "FOMO": 0.6,
+        "IBU": 0.45
+      },
+      "discrepancy": {
+        "CR": -0.45
+      },
+      "missing_b_extra": 0
+    },
+    "negative": {
+      "description": "Perceived deadline doubt or relief",
+      "earlier": {},
+      "discrepancy": {
+        "FOMO": -0.76,
+        "IBU": -0.69,
+        "CR": -0.9
+      },
+      "missing_b_extra": 0
+    },
+    "competing": {
+      "description": "Early urgency and discrepancy push in opposite directions",
+      "earlier": {
+        "FOMO": 0.42,
+        "IBU": 0.32
+      },
+      "discrepancy": {
+        "FOMO": -0.48,
+        "IBU": -0.45,
+        "CR": -0.8,
+        "CHECKOUT": -0.32
+      },
+      "missing_b_extra": 0
+    },
+    "decoupled": {
+      "description": "Lower credibility and less checkout while product urge persists",
+      "earlier": {},
+      "discrepancy": {
+        "CR": -1.05,
+        "CHECKOUT": -0.9
+      },
+      "missing_b_extra": 0
+    },
+    "missingness_stress": {
+      "description": "Arm-invariant underlying outcomes with differential, score-dependent missingness",
+      "earlier": {},
+      "discrepancy": {},
+      "missing_b_extra": 1.2,
+      "missing_outcome_slope": 0.85
+    }
+  },
+  "sensitivity": {
+    "ordinal.threshold_scale": [
+      0.75,
+      1.25
+    ],
+    "ordinal.item_noise": [
+      0.55,
+      1.05
+    ],
+    "ordinal.style": [
+      0,
+      0.55
+    ],
+    "baseline.valuation_urge": [
+      0.35,
+      0.95
+    ],
+    "checkout.budget": [
+      0.25,
+      1.2
+    ],
+    "checks.notice_intercept": [
+      -0.75,
+      1.25
+    ],
+    "checks.recall_intercept": [
+      0.1,
+      2.1
+    ],
+    "missing.item_logit": [
+      -5.3,
+      -3.4
+    ],
+    "missing.late_page_probability": [
+      0,
+      0.09
+    ],
+    "earlier_amplitude": [
+      0.5,
+      1.5
+    ],
+    "discrepancy_amplitude": [
+      0.5,
+      1.5
+    ]
+  }
+}
