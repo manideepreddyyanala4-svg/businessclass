@@ -1,0 +1,52 @@
+data_status,scenario,synthetic_id,assigned_arm,FOMO1,FOMO2,FOMO3,FOMO4,IBU1,IBU2,IBU3,CHECKOUT,CR1,CR2,CR3,CR4,MC1,MC2,completion_method,completion_m,record_status
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0001,A,4,5,4,5,5,6,4,Continue to simulated checkout,6,5,7,5,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0002,A,3,4,4,4,1,1,2,Leave the offer,6,5,5,5,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0003,A,4,3,3,4,3,4,3,Leave the offer,5,5,5,5,Continued counting down in line with elapsed time,Cannot remember,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0004,A,5,3,4,4,4,5,4,Leave the offer,4,4,4,4,Cannot tell,05:00,donor_knn_same_arm,18,contains generated replacement(s)
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0005,A,5,4,5,5,2,3,3,Leave the offer,2,2,2,2,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0006,A,6,5,5,6,5,5,6,Continue to simulated checkout,3,5,3,6,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,contains generated replacement(s)
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0007,A,1,2,2,2,2,3,2,Leave the offer,5,7,6,6,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0008,A,3,7,4,4,4,4,5,Leave the offer,6,7,7,7,Continued counting down in line with elapsed time,Cannot remember,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0009,A,4,3,3,3,4,4,4,Leave the offer,4,5,5,5,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,contains generated replacement(s)
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0010,A,7,7,6,7,6,5,4,Continue to simulated checkout,4,3,3,4,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0011,A,1,3,1,1,4,3,4,Leave the offer,6,6,6,6,Cannot tell,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0012,A,3,3,2,3,2,3,4,Leave the offer,5,5,5,4,Cannot tell,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0013,A,3,4,4,4,7,7,6,Leave the offer,6,4,5,3,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0014,A,3,4,4,1,3,4,3,Continue to simulated checkout,2,5,4,3,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0015,A,4,5,5,1,4,6,6,Continue to simulated checkout,4,3,3,3,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,contains generated replacement(s)
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0016,A,2,3,5,4,4,6,6,Leave the offer,5,3,4,4,Appeared to restart / show more time than expected,09:00,donor_knn_same_arm,18,contains generated replacement(s)
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0017,A,4,7,4,4,5,7,6,Continue to simulated checkout,4,6,6,6,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0018,A,5,5,6,4,5,4,4,Leave the offer,4,5,5,4,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0019,A,4,3,5,4,7,6,7,Continue to simulated checkout,5,5,5,5,Appeared to restart / show more time than expected,Cannot remember,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0020,A,5,4,5,4,5,4,4,Continue to simulated checkout,7,5,5,5,Continued counting down in line with elapsed time,Cannot remember,donor_knn_same_arm,18,contains generated replacement(s)
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0021,A,3,3,3,3,3,4,4,Continue to simulated checkout,4,3,3,3,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0022,A,3,5,5,3,7,7,6,Continue to simulated checkout,3,3,4,6,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,contains generated replacement(s)
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0023,A,4,4,2,2,2,1,1,Leave the offer,7,7,6,7,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0024,A,4,4,4,4,4,4,4,Leave the offer,4,4,4,4,Cannot tell,05:00,donor_knn_same_arm,18,contains generated replacement(s)
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0025,A,2,3,3,3,3,3,4,Leave the offer,6,6,5,6,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-A-0026,A,3,5,4,1,4,3,2,Leave the offer,5,5,5,5,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0001,B,2,3,1,3,5,5,6,Continue to simulated checkout,5,3,6,5,Cannot tell,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0002,B,3,5,4,3,7,5,5,Continue to simulated checkout,6,5,5,5,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0003,B,2,1,4,3,3,3,4,Leave the offer,5,4,7,4,Cannot tell,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0004,B,3,3,3,3,4,3,3,Leave the offer,4,4,3,4,Cannot tell,01:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0005,B,1,2,2,1,4,4,4,Leave the offer,3,2,2,3,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0006,B,6,5,6,5,5,6,4,Continue to simulated checkout,1,4,2,3,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0007,B,3,4,4,4,5,5,5,Leave the offer,5,5,4,5,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0008,B,2,3,3,3,5,6,3,Leave the offer,5,3,4,3,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0009,B,3,3,3,4,3,4,3,Leave the offer,3,4,5,5,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0010,B,4,4,4,4,4,4,4,Continue to simulated checkout,4,4,4,4,Appeared to restart / show more time than expected,Cannot remember,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0011,B,3,3,2,1,4,4,4,Leave the offer,4,4,2,3,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0012,B,1,1,1,1,3,2,2,Leave the offer,1,1,2,1,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0013,B,3,7,6,2,6,5,6,Leave the offer,6,5,4,5,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0014,B,2,3,2,1,6,6,2,Leave the offer,3,3,2,4,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0015,B,3,4,5,1,6,7,7,Continue to simulated checkout,6,6,3,5,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0016,B,3,5,4,2,5,5,4,Continue to simulated checkout,2,3,3,4,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0017,B,2,3,3,2,1,2,1,Leave the offer,4,4,4,4,Cannot tell,05:00,donor_knn_same_arm,18,contains generated replacement(s)
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0018,B,6,6,4,5,5,3,5,Leave the offer,4,5,7,4,Continued counting down in line with elapsed time,Cannot remember,donor_knn_same_arm,18,contains generated replacement(s)
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0019,B,1,1,1,2,3,1,1,Leave the offer,2,3,1,2,Appeared to restart / show more time than expected,01:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0020,B,4,5,4,4,6,4,3,Leave the offer,4,6,4,5,Appeared to restart / show more time than expected,01:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0021,B,6,5,3,4,7,6,5,Leave the offer,1,4,1,2,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0022,B,3,3,4,3,2,4,3,Leave the offer,3,4,1,2,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0023,B,3,5,2,3,5,6,3,Continue to simulated checkout,6,5,5,6,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0024,B,2,2,2,3,1,1,3,Leave the offer,2,1,1,1,Appeared to restart / show more time than expected,05:00,donor_knn_same_arm,18,all original values
+SYNTHETIC_HISTORICAL_V2,historical_v2,HIST-V2-B-0025,B,4,3,3,3,3,4,4,Leave the offer,6,5,5,5,Continued counting down in line with elapsed time,05:00,donor_knn_same_arm,18,all original values
