@@ -28,3 +28,7 @@ Independent statistics; record-level audit; generator audit; predeclared histori
 ## Next
 
 Excel deliverables, figures, reports, handover, hashes.
+
+## Scope correction (user, 16 Dec 2026) — data only
+
+Final deliverables: `excel/FOMO_150_SYNTHETIC_AUDITED.xlsx`, `excel/FOMO_HISTORICAL_51_COMPLETED_SYNTHETIC.xlsx`, `VALIDATION_LOG.md`. All cells re-opened and verified (`outputs/deliverable_verification.json`, 0 failures). Paper, slides, publication tables, extended reports and professor-requirement files were cancelled; figures committed earlier (`figures/`) are not maintained further.

@@ -1,0 +1,106 @@
+{
+  "FOMO_150_SYNTHETIC_AUDITED.xlsx": {
+    "sheets": [
+      "README",
+      "All_Records_150",
+      "Condition_A_75",
+      "Condition_B_75",
+      "Stipulated_Profile_Inputs",
+      "Data_Dictionary",
+      "Validation_Checks",
+      "Provenance",
+      "Errata_Folder14",
+      "Limitations"
+    ],
+    "All_Records_150": {
+      "records": 150,
+      "arms": {
+        "A": 75,
+        "B": 75
+      },
+      "unique_ids": 150,
+      "original_cells_equal": 2100,
+      "generated_cells_ok": 0,
+      "failures": [],
+      "n_failures": 0,
+      "batch_scenario": [
+        [
+          "V2B1",
+          "kb_mixture"
+        ]
+      ]
+    },
+    "Condition_A_75": {
+      "records": 75,
+      "arms": {
+        "A": 75
+      },
+      "unique_ids": 75,
+      "original_cells_equal": 1050,
+      "generated_cells_ok": 0,
+      "failures": [],
+      "n_failures": 0,
+      "batch_scenario": [
+        [
+          "V2B1",
+          "kb_mixture"
+        ]
+      ]
+    },
+    "Condition_B_75": {
+      "records": 75,
+      "arms": {
+        "B": 75
+      },
+      "unique_ids": 75,
+      "original_cells_equal": 1050,
+      "generated_cells_ok": 0,
+      "failures": [],
+      "n_failures": 0,
+      "batch_scenario": [
+        [
+          "V2B1",
+          "kb_mixture"
+        ]
+      ]
+    }
+  },
+  "FOMO_HISTORICAL_51_COMPLETED_SYNTHETIC.xlsx": {
+    "sheets": [
+      "README",
+      "Completed_Copy_m1",
+      "Value_Origin_Flags_m1",
+      "All_20_Completions",
+      "Completion_Spread",
+      "Straight_Liner_A0024",
+      "Imputation_Ledger",
+      "Data_Dictionary"
+    ],
+    "Completed_Copy_m1": {
+      "records": 51,
+      "arms": {
+        "A": 26,
+        "B": 25
+      },
+      "unique_ids": 51,
+      "original_cells_equal": 701,
+      "generated_cells_ok": 13,
+      "failures": [],
+      "n_failures": 0
+    },
+    "origin_flags_GENERATED": 13,
+    "origin_flags_match_mask": true,
+    "ledger_rows": 260,
+    "ledger_m1_matches_copy": true,
+    "spread_formulas_match_python": true
+  },
+  "preservation": {
+    "legacy_csv_sha256_ok": true,
+    "folders_12_13_14_unmodified": true,
+    "git_status": ""
+  },
+  "file_sha256": {
+    "FOMO_150_SYNTHETIC_AUDITED.xlsx": "c21635f4839bdb62501d37ff24c20998e1c506376fa24430416c781ca50a16ec",
+    "FOMO_HISTORICAL_51_COMPLETED_SYNTHETIC.xlsx": "0d8f05c360e7c8146da51d4ce2f44b9dee19d1d27ac2ec93fb5beaa5603acaff"
+  }
+}
